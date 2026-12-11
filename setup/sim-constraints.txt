@@ -1,0 +1,5 @@
+# RPent simulator compatibility; inference runs on the remote server.
+mujoco==3.3.0
+robosuite==1.5.2
+numpy==1.26.4
+opencv-python==4.11.0.86

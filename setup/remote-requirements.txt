@@ -1,0 +1,4 @@
+# Local HTTP and protocol test dependencies, in the existing simulation environment.
+requests==2.34.2
+starlette==1.10.0
+uvicorn==0.54.0

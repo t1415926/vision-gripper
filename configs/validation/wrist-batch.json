@@ -1,0 +1,117 @@
+{
+  "base": {
+    "backend": "grasp",
+    "execute_steps": 5,
+    "max_steps": 400,
+    "control_hz": 20,
+    "empty_mask_policy": "continue",
+    "noise_seed": 100000,
+    "warmup_queries": 1,
+    "inputs": [
+      "wrist_rgb",
+      "target_mask",
+      "joint_pos",
+      "gripper_qpos",
+      "instruction"
+    ]
+  },
+  "cases": [
+    {
+      "scene": {
+        "format_version": "1.2.0",
+        "suite": "custom_cube",
+        "task_id": 0,
+        "task_name": "combo_v2_color_primitives_base_n3",
+        "initial_state": 9,
+        "seed": 0,
+        "target": "cylinder_purple",
+        "instruction": "Grasp the masked object and lift it above the table.",
+        "robot": "Panda",
+        "camera": "agentview",
+        "image_size": 256,
+        "control_hz": 20,
+        "max_steps": 400,
+        "settle_steps": 20,
+        "lift_height_m": 0.08,
+        "hold_steps": 10,
+        "output_dir": "/aidata/Dts/vison-arm/outputs/campaign-train-4gpu-visible-v2-20261029/batches/combo_v2_color_primitives_base_n3/attempts/0016-36e7eb94a3d5"
+      },
+      "empty_mask_policy": "continue"
+    },
+    {
+      "scene": {
+        "format_version": "1.2.0",
+        "suite": "custom_cube",
+        "task_id": 0,
+        "task_name": "combo_v2_color_primitives_base_n3",
+        "initial_state": 9,
+        "seed": 0,
+        "target": "cylinder_purple",
+        "instruction": "Grasp the masked object and lift it above the table.",
+        "robot": "Panda",
+        "camera": "agentview",
+        "image_size": 256,
+        "control_hz": 20,
+        "max_steps": 400,
+        "settle_steps": 20,
+        "lift_height_m": 0.08,
+        "hold_steps": 10,
+        "output_dir": "/aidata/Dts/vison-arm/outputs/campaign-train-4gpu-visible-v2-20261029/batches/combo_v2_color_primitives_base_n3/attempts/0016-36e7eb94a3d5"
+      },
+      "empty_mask_policy": "terminate"
+    },
+    {
+      "scene": {
+        "format_version": "1.2.0",
+        "suite": "custom_cube",
+        "task_id": 0,
+        "task_name": "combo_v2_color_primitives_base_n3",
+        "initial_state": 9,
+        "seed": 0,
+        "target": "cylinder_cyan",
+        "instruction": "Grasp the masked object and lift it above the table.",
+        "robot": "Panda",
+        "camera": "agentview",
+        "image_size": 256,
+        "control_hz": 20,
+        "max_steps": 400,
+        "settle_steps": 20,
+        "lift_height_m": 0.08,
+        "hold_steps": 10,
+        "output_dir": "/aidata/Dts/vison-arm/outputs/campaign-train-4gpu-visible-v2-20261029/batches/combo_v2_color_primitives_base_n3/attempts/0016-36e7eb94a3d5"
+      },
+      "empty_mask_policy": "continue"
+    },
+    {
+      "scene": {
+        "format_version": "1.2.0",
+        "suite": "custom_cube",
+        "task_id": 0,
+        "task_name": "combo_v2_color_primitives_base_n3",
+        "initial_state": 9,
+        "seed": 0,
+        "target": "cylinder_cyan",
+        "instruction": "Grasp the masked object and lift it above the table.",
+        "robot": "Panda",
+        "camera": "agentview",
+        "image_size": 256,
+        "control_hz": 20,
+        "max_steps": 400,
+        "settle_steps": 20,
+        "lift_height_m": 0.08,
+        "hold_steps": 10,
+        "output_dir": "/aidata/Dts/vison-arm/outputs/campaign-train-4gpu-visible-v2-20261029/batches/combo_v2_color_primitives_base_n3/attempts/0016-36e7eb94a3d5"
+      },
+      "empty_mask_policy": "terminate"
+    }
+  ],
+  "models": [
+    {
+      "adapter": "mask_smolvla",
+      "checkpoint": "/aidata/Dts/vison-arm/outputs/training-runs/wrist-smolvla-v1/checkpoints/step-00030000",
+      "chunk_size": 50,
+      "num_steps": 10,
+      "device": "cuda:0"
+    }
+  ]
+}

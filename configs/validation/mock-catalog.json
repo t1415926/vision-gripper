@@ -1,0 +1,1 @@
+{"backend": "mock", "scenes": {"mock": {"config": {"target": "mock_a", "control_hz": 20, "max_steps": 8}, "targets": ["mock_a", "mock_b"], "initial_state_count": 1}}, "models": {"mock": {"adapter": "mock", "chunk_size": 3}}}

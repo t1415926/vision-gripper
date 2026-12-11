@@ -1,0 +1,22 @@
+name: development-20-predeclared
+jobs:
+  - config: configs/data_generation/cube_pair_wide.yaml
+    initial_states: [0]
+    targets: [cube_1, cube_2]
+    repeat: 4
+  - config: configs/data_generation/dev_grasp_box_0_v4c.yaml
+    initial_states: [0]
+    targets: [target]
+    repeat: 3
+  - config: configs/data_generation/dev_grasp_cylinder_0_v4c.yaml
+    initial_states: [0]
+    targets: [target]
+    repeat: 3
+  - config: configs/data_generation/dev_grasp_butter_0_v4c.yaml
+    initial_states: [0]
+    targets: [target]
+    repeat: 3
+  - config: configs/data_generation/dev_grasp_cream_cheese_0_v4c.yaml
+    initial_states: [0]
+    targets: [target]
+    repeat: 3

@@ -1,0 +1,17 @@
+format_version: 1.2.0
+suite: custom_cube
+task_id: 0
+task_name: candidate_v2_color_primitives_base_n7
+initial_state: 0
+seed: 0
+target: cylinder_purple
+instruction: Grasp the masked object and lift it above the table.
+robot: Panda
+camera: agentview
+image_size: 256
+control_hz: 20
+max_steps: 400
+settle_steps: 20
+lift_height_m: 0.08
+hold_steps: 10
+output_dir: /aidata/Dts/vison-arm/data/candidate_v2_color_primitives_base_n7

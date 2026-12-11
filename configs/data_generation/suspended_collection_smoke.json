@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "targets": [
+    "box_red",
+    "cylinder_green"
+  ],
+  "positions": [
+    {
+      "id": "p0",
+      "xyz": [
+        0.55,
+        -0.08,
+        0.32
+      ]
+    },
+    {
+      "id": "p1",
+      "xyz": [
+        0.53,
+        -0.08,
+        0.34
+      ]
+    }
+  ],
+  "backgrounds": [
+    "wood_light",
+    "tile_brown"
+  ],
+  "motions": [
+    {
+      "id": "hover",
+      "config": {
+        "motion_type": "hover",
+        "speed_mps": 0
+      }
+    },
+    {
+      "id": "linear_1",
+      "config": {
+        "motion_type": "linear_pingpong_3d",
+        "speed_mps": 0.01
+      }
+    },
+    {
+      "id": "ellipse_1",
+      "config": {
+        "motion_type": "ellipse_3d",
+        "speed_mps": 0.01
+      }
+    }
+  ],
+  "repeats": 1,
+  "seed": 42,
+  "visibility": {
+    "minimum_pixels": 32,
+    "edge_margin_pixels": 2,
+    "scope": "entire_episode"
+  }
+}

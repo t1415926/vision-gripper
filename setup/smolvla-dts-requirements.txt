@@ -1,0 +1,15 @@
+# Targeted SmolVLA dependencies for existing Dts Python 3.11 environment.
+# Keep simulator torch/numpy unchanged. Install torchvision with CUDA 12.6 separately.
+torch==2.6.0+cu126
+numpy==1.26.4
+transformers==5.5.4
+huggingface-hub==1.33.0
+draccus==0.11.6
+gymnasium==1.4.0
+tensorboard==2.21.0
+einops==0.8.2
+safetensors==0.8.0
+accelerate==1.15.0
+h5py==3.16.0
+pytest>=8
+num2words==0.5.14

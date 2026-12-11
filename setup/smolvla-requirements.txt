@@ -1,0 +1,5 @@
+# Use a separate Python >=3.12 environment; do not install into libero-sim.
+lerobot[smolvla] @ git+https://github.com/huggingface/lerobot.git@9f45b7b37cc4b33f8ecdb503aa4d209370bd528d
+pytest>=8
+h5py>=3.11,<4
+tensorboard>=2.18,<3

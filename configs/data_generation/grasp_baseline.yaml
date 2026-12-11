@@ -1,0 +1,18 @@
+# Scene identity is checked by name as well as suite-local index.
+format_version: "1.0.0"
+suite: libero_spatial
+task_id: 2
+task_name: pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate
+initial_state: 0
+seed: 0
+target: akita_black_bowl_1
+instruction: Grasp the masked object and lift it above the table.
+robot: Panda
+camera: agentview
+image_size: 256
+control_hz: 20
+max_steps: 400
+settle_steps: 20
+lift_height_m: 0.08
+hold_steps: 10
+output_dir: /aidata/Dts/vison-arm/data/grasp_baseline

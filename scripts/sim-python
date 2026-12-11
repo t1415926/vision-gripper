@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+SIM_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$SIM_ROOT"
+unset PYTHONPATH
+export PYTHONNOUSERSITE=1
+export PYTHONPATH="$SIM_ROOT"
+export LIBERO_CONFIG_PATH="$SIM_ROOT/.local/libero"
+export HF_HOME="$SIM_ROOT/.local/huggingface"
+export MUJOCO_GL=egl
+export PYOPENGL_PLATFORM=egl
+# Device 3 was the least busy at deployment; does not alter other GPU processes.
+export MUJOCO_EGL_DEVICE_ID="${MUJOCO_EGL_DEVICE_ID:-3}"
+mkdir -p "$LIBERO_CONFIG_PATH"
+exec /home/anaconda3/bin/conda run --no-capture-output -p /home/Dts/.conda/envs/Dts python "$@"

@@ -1,0 +1,17 @@
+format_version: 1.2.0
+suite: custom_cube
+task_id: 0
+task_name: combo_v2_native_clutter_warm_n3
+initial_state: 0
+seed: 0
+target: butter_target
+instruction: Grasp the masked object and lift it above the table.
+robot: Panda
+camera: agentview
+image_size: 256
+control_hz: 20
+max_steps: 400
+settle_steps: 20
+lift_height_m: 0.08
+hold_steps: 10
+output_dir: /aidata/Dts/vison-arm/data/combo_v2_native_clutter_warm_n3

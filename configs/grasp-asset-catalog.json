@@ -1,0 +1,1561 @@
+{
+  "audit_version": 1,
+  "assets": [
+    {
+      "asset": "butter",
+      "registered_class": "libero.libero.envs.objects.hope_objects.Butter",
+      "source_file": "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/envs/objects/hope_objects.py",
+      "source_sha256": "70ee607faf5dca4f69c5db96fbf79080990b7c39a0f08d99b074c67f0acbd62d",
+      "files_sha256": {
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/butter/butter.xml": "2d0d3ffd627243007e8bd8106140f9b5abbf6115a30a59c21405e8c26ffb8aa9",
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/butter/texture_map.png": "e344d473644d71b919484f6b93d52707ea4821fe05c14514d7cd6cc24f2486c2",
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/butter/visual/butter_vis.msh": "88b3916e53c813c7e06c856d7e0563e636c07247d95982c2cd05abc0ebd0cc68"
+      },
+      "loadable": true,
+      "expert_status": "verified_bounded_configurations",
+      "geometry": [
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "quat_wxyz": [
+            0.7071067811865476,
+            0.0,
+            0.7071067811865476,
+            0.0
+          ],
+          "size": [
+            0.00871,
+            0.01977,
+            0.03809
+          ],
+          "contact": true
+        },
+        {
+          "group": 1,
+          "type": 7,
+          "pos": [
+            0.0001708115731139607,
+            0.0002669209766418181,
+            -2.2284162581153688e-05
+          ],
+          "quat_wxyz": [
+            -0.0017353456477380291,
+            0.7079076996210629,
+            -0.0007788219645061267,
+            0.706302393333797
+          ],
+          "size": [
+            0.009045871439471467,
+            0.019854811517665733,
+            0.03888620337967693
+          ],
+          "contact": false
+        }
+      ],
+      "bounds_local_m": {
+        "0": {
+          "min": [
+            -0.038090000000000006,
+            -0.019770000000000003,
+            -0.008710000000000002
+          ],
+          "max": [
+            0.038090000000000006,
+            0.019770000000000003,
+            0.008710000000000002
+          ],
+          "size": [
+            0.07618000000000001,
+            0.039540000000000006,
+            0.017420000000000005
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1": {
+          "min": [
+            -0.03874117650639688,
+            -0.019563375272218075,
+            -0.008976104630211102
+          ],
+          "max": [
+            0.03873484705476288,
+            0.020056410183488083,
+            0.008976103839329933
+          ],
+          "size": [
+            0.07747602356115976,
+            0.03961978545570616,
+            0.017952208469541035
+          ],
+          "center": [
+            -3.164725817000197e-06,
+            0.0002465174556350036,
+            -3.954405847911291e-10
+          ]
+        }
+      },
+      "mass_kg": 0.005247177842399999,
+      "default_rotation": [
+        0.0,
+        0.0
+      ],
+      "default_rotation_axis": "x",
+      "stable_isolated_pose": {
+        "position": [
+          1.9206336054676869e-19,
+          2.8474267690825465e-19,
+          0.008695477418608112
+        ],
+        "quat_wxyz": [
+          1.0,
+          -9.313749091284865e-18,
+          3.990043313677621e-18,
+          -2.197438584625483e-34
+        ],
+        "velocity_norm": 2.925578956467793e-16
+      },
+      "note": "Isolated collision-only inertia matching robosuite compiler, gravity settling; not robot acceptance. group 0 collision; group 1 visual.",
+      "default_collection_eligible": "only exact verified scene/target/state/spec",
+      "reason": "Thin native box; upward 4mm pad-center offset; close along local Y.",
+      "verification_manifest": "configs/grasp-verification.json"
+    },
+    {
+      "asset": "cream_cheese",
+      "registered_class": "libero.libero.envs.objects.hope_objects.CreamCheese",
+      "source_file": "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/envs/objects/hope_objects.py",
+      "source_sha256": "70ee607faf5dca4f69c5db96fbf79080990b7c39a0f08d99b074c67f0acbd62d",
+      "files_sha256": {
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/cream_cheese/cream_cheese.xml": "a1bbeb0321d9d20d723aca62baa54f6012bf74c0af5d4f767a58ca0cdde50d95",
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/cream_cheese/texture_map.png": "6ef390c92c83f6f27da79df09130e48bda6785f98181942d2ec2548ab2afa814",
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/cream_cheese/visual/cream_cheese_vis.msh": "0110fcd0351384174e70956ae83c4b30a677bc5673aa8107213b73334efbdf3b"
+      },
+      "loadable": true,
+      "expert_status": "verified_bounded_configurations",
+      "geometry": [
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "quat_wxyz": [
+            0.7071067811865476,
+            0.0,
+            0.7071067811865476,
+            0.0
+          ],
+          "size": [
+            0.008936,
+            0.021336,
+            0.040608
+          ],
+          "contact": true
+        },
+        {
+          "group": 1,
+          "type": 7,
+          "pos": [
+            0.00014430254462453334,
+            0.00013470332442566612,
+            -0.00010955976499793091
+          ],
+          "quat_wxyz": [
+            -0.008286557446406995,
+            0.7077975026787249,
+            -0.0051113155641889785,
+            0.7063482870515474
+          ],
+          "size": [
+            0.009624911302598304,
+            0.02154615543544989,
+            0.04156558280080977
+          ],
+          "contact": false
+        }
+      ],
+      "bounds_local_m": {
+        "0": {
+          "min": [
+            -0.040608000000000005,
+            -0.021336000000000004,
+            -0.008936000000000001
+          ],
+          "max": [
+            0.040608000000000005,
+            0.021336000000000004,
+            0.008936000000000001
+          ],
+          "size": [
+            0.08121600000000001,
+            0.04267200000000001,
+            0.017872000000000002
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "1": {
+          "min": [
+            -0.041251591023635445,
+            -0.02135376741794435,
+            -0.009711576546453158
+          ],
+          "max": [
+            0.04162065590594623,
+            0.021210862388420335,
+            0.009673343735400585
+          ],
+          "size": [
+            0.08287224692958167,
+            0.04256462980636468,
+            0.01938492028185374
+          ],
+          "center": [
+            0.00018453244115539114,
+            -7.145251476200695e-05,
+            -1.9116405526286608e-05
+          ]
+        }
+      },
+      "mass_kg": 0.006193808164454399,
+      "default_rotation": [
+        0.0,
+        0.0
+      ],
+      "default_rotation_axis": "x",
+      "stable_isolated_pose": {
+        "position": [
+          1.1987102124157271e-18,
+          2.170999241970649e-19,
+          0.00892147741860811
+        ],
+        "quat_wxyz": [
+          1.0,
+          -3.237386341568682e-18,
+          7.005381017429139e-17,
+          8.897659257236454e-22
+        ],
+        "velocity_norm": 2.926056609383294e-16
+      },
+      "note": "Isolated collision-only inertia matching robosuite compiler, gravity settling; not robot acceptance. group 0 collision; group 1 visual.",
+      "default_collection_eligible": "only exact verified scene/target/state/spec",
+      "reason": "Thin native box; upward 4mm pad-center offset; close along local Y.",
+      "verification_manifest": "configs/grasp-verification.json"
+    },
+    {
+      "asset": "chocolate_pudding",
+      "registered_class": "libero.libero.envs.objects.hope_objects.ChocolatePudding",
+      "source_file": "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/envs/objects/hope_objects.py",
+      "source_sha256": "70ee607faf5dca4f69c5db96fbf79080990b7c39a0f08d99b074c67f0acbd62d",
+      "files_sha256": {
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/chocolate_pudding/chocolate_pudding.xml": "f2ec3318aeed8feb6b16d234149ce52127050e81c65f7d43aaa6384cdd26ecf2",
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/chocolate_pudding/texture_map.png": "4d2db3872437523fd5fc5611728c154d475d05642c0d2a64ce60065e3c6ffc48",
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/chocolate_pudding/visual/textured_vis.msh": "34c7f14b29daa9f99daafe962866e0b4ea59d38863d04e3da1d4a7ed4e6244fd"
+      },
+      "loadable": true,
+      "expert_status": "candidate_no_strategy",
+      "geometry": [
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.0005,
+            0.0,
+            0.00063
+          ],
+          "quat_wxyz": [
+            0.7071067811865476,
+            0.0,
+            0.7071067811865476,
+            0.0
+          ],
+          "size": [
+            0.01371,
+            0.02316,
+            0.0401
+          ],
+          "contact": true
+        },
+        {
+          "group": 1,
+          "type": 7,
+          "pos": [
+            -0.00035090988160204397,
+            -0.00016398239849579725,
+            4.722351504100643e-05
+          ],
+          "quat_wxyz": [
+            -0.011745145543421542,
+            0.7065420687448438,
+            -0.009744019001119375,
+            0.7075064739941468
+          ],
+          "size": [
+            0.014914656771215867,
+            0.024976479768285043,
+            0.042035631311412094
+          ],
+          "contact": false
+        }
+      ],
+      "bounds_local_m": {
+        "0": {
+          "min": [
+            -0.040600000000000004,
+            -0.023160000000000004,
+            -0.013080000000000003
+          ],
+          "max": [
+            0.0396,
+            0.023160000000000004,
+            0.014340000000000004
+          ],
+          "size": [
+            0.08020000000000001,
+            0.04632000000000001,
+            0.027420000000000007
+          ],
+          "center": [
+            -0.0005000000000000004,
+            0.0,
+            0.0006300000000000004
+          ]
+        },
+        "1": {
+          "min": [
+            -0.041748796751314564,
+            -0.024706601013587626,
+            -0.014916259640033505
+          ],
+          "max": [
+            0.04174880119657391,
+            0.024765150413176517,
+            0.015007049179378968
+          ],
+          "size": [
+            0.08349759794788847,
+            0.049471751426764146,
+            0.02992330881941247
+          ],
+          "center": [
+            2.2226296740590623e-09,
+            2.927469979444562e-05,
+            4.5394769672731615e-05
+          ]
+        }
+      },
+      "mass_kg": 0.010186157088,
+      "default_rotation": [
+        0.0,
+        0.0
+      ],
+      "default_rotation_axis": "x",
+      "stable_isolated_pose": {
+        "position": [
+          -1.2211348136081395e-18,
+          2.19958284209664e-20,
+          0.013065477418608112
+        ],
+        "quat_wxyz": [
+          1.0,
+          4.821146915149365e-18,
+          -5.5221822383830857e-17,
+          1.3132680795587997e-22
+        ],
+        "velocity_norm": 2.9193403592372753e-16
+      },
+      "note": "Isolated collision-only inertia matching robosuite compiler, gravity settling; not robot acceptance. group 0 collision; group 1 visual.",
+      "default_collection_eligible": false,
+      "reason": "Deferred: collision center offset [-0.0005,0,0.00063] m; not yet expert validated."
+    },
+    {
+      "asset": "alphabet_soup",
+      "registered_class": "libero.libero.envs.objects.hope_objects.AlphabetSoup",
+      "source_file": "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/envs/objects/hope_objects.py",
+      "source_sha256": "70ee607faf5dca4f69c5db96fbf79080990b7c39a0f08d99b074c67f0acbd62d",
+      "files_sha256": {
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/alphabet_soup/alphabet_soup.xml": "09a230f3cc5cbb437190adb9d2212ad20edfb5904bda8094a5db7acb2595afc3",
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/alphabet_soup/texture_map.png": "cd47556b3b2916ae138e8fd370d4f5192a2fe100369eec254c3c173409f48674",
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/alphabet_soup/visual/textured_vis.msh": "a9f36a95f4ad97cb141f134251114d46cc4f3950229d76ac815e751cc0cf121e"
+      },
+      "loadable": true,
+      "expert_status": "candidate_no_strategy",
+      "geometry": [
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.0,
+            -0.00104,
+            -0.00235
+          ],
+          "quat_wxyz": [
+            0.5,
+            -0.5,
+            0.5,
+            0.5
+          ],
+          "size": [
+            0.01874,
+            0.02352,
+            0.03625
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02599,
+            -0.0,
+            -0.00209
+          ],
+          "quat_wxyz": [
+            0.7071067811865476,
+            0.7071067811865476,
+            0.0,
+            -0.0
+          ],
+          "size": [
+            0.00226,
+            0.01471,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.0247,
+            -0.0006,
+            -0.00209
+          ],
+          "quat_wxyz": [
+            0.7071067811865476,
+            0.7071067811865476,
+            0.0,
+            -0.0
+          ],
+          "size": [
+            0.00226,
+            0.01662,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.00012,
+            -0.0006,
+            -0.02413
+          ],
+          "quat_wxyz": [
+            0.5,
+            -0.5,
+            0.5,
+            0.5
+          ],
+          "size": [
+            0.00421,
+            0.01985,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.00012,
+            -0.0006,
+            0.01776
+          ],
+          "quat_wxyz": [
+            0.5,
+            -0.5,
+            0.5,
+            0.5
+          ],
+          "size": [
+            0.00421,
+            0.01985,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.00012,
+            -0.0006,
+            -0.0326
+          ],
+          "quat_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            -0.5
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.00012,
+            -0.0006,
+            0.02575
+          ],
+          "quat_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            -0.5
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.02944,
+            -0.0006,
+            -0.00291
+          ],
+          "quat_wxyz": [
+            0.000299998607379697,
+            0.000299998607379697,
+            -0.7071067175475252,
+            0.7071067175475252
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02931,
+            -0.0006,
+            -0.00291
+          ],
+          "quat_wxyz": [
+            0.7071067175475252,
+            0.7071067175475252,
+            0.000299998607379697,
+            -0.000299998607379697
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02689,
+            -0.0006,
+            0.00853
+          ],
+          "quat_wxyz": [
+            0.6966059038300074,
+            0.6966059038300074,
+            -0.1214092860912149,
+            0.1214092860912149
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.02654,
+            -0.0006,
+            -0.01619
+          ],
+          "quat_wxyz": [
+            0.16993106898873805,
+            -0.16993106898873805,
+            0.6863843178514095,
+            0.6863843178514095
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.01763,
+            -0.0006,
+            -0.02495
+          ],
+          "quat_wxyz": [
+            0.30330228918266644,
+            -0.30330228918266644,
+            0.6387548210202051,
+            0.6387548210202051
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.00964,
+            -0.0006,
+            -0.03099
+          ],
+          "quat_wxyz": [
+            0.41277954478696904,
+            -0.41277954478696904,
+            0.5741193668615113,
+            0.5741193668615113
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.0127,
+            -0.0006,
+            0.02274
+          ],
+          "quat_wxyz": [
+            0.41277954478696904,
+            -0.41277954478696904,
+            0.5741193668615113,
+            0.5741193668615113
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.0124,
+            -0.0006,
+            -0.02961
+          ],
+          "quat_wxyz": [
+            0.36901930890128537,
+            0.36901930890128537,
+            -0.6031788703676693,
+            0.6031788703676693
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02167,
+            -0.0006,
+            -0.02144
+          ],
+          "quat_wxyz": [
+            0.6513726690049794,
+            0.6513726690049794,
+            0.27516112747502974,
+            -0.27516112747502974
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02696,
+            -0.00099,
+            -0.01169
+          ],
+          "quat_wxyz": [
+            0.052049888686227085,
+            0.052049888686227085,
+            -0.7051884918855039,
+            0.7051884918855039
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.027,
+            -0.0006,
+            0.00886
+          ],
+          "quat_wxyz": [
+            0.13049038603028,
+            0.13049038603028,
+            -0.694962055909291,
+            0.694962055909291
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.02005,
+            -0.0006,
+            0.01808
+          ],
+          "quat_wxyz": [
+            0.65572147189964,
+            0.65572147189964,
+            0.2646305940169611,
+            -0.2646305940169611
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02026,
+            -0.0006,
+            0.01494
+          ],
+          "quat_wxyz": [
+            0.20946039200549046,
+            -0.20946039200549046,
+            0.6753712639585032,
+            0.6753712639585032
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.01084,
+            -0.0006,
+            0.02397
+          ],
+          "quat_wxyz": [
+            0.5620407823613135,
+            -0.5620407823613135,
+            0.42908059728060716,
+            0.42908059728060716
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 1,
+          "type": 7,
+          "pos": [
+            -0.00024394359334051967,
+            -2.2218833333486705e-05,
+            -0.0029265037097260913
+          ],
+          "quat_wxyz": [
+            0.6947172329357072,
+            0.7032623663677389,
+            0.10478034480913573,
+            -0.10867883719787691
+          ],
+          "size": [
+            0.033113852314836524,
+            0.03785461639515339,
+            0.042044369323508024
+          ],
+          "contact": false
+        }
+      ],
+      "bounds_local_m": {
+        "0": {
+          "min": [
+            -0.03134342535642978,
+            -0.03859,
+            -0.0348779100907935
+          ],
+          "max": [
+            0.031085888120213512,
+            0.03760000000000001,
+            0.02752
+          ],
+          "size": [
+            0.062429313476643294,
+            0.07619000000000001,
+            0.0623979100907935
+          ],
+          "center": [
+            -0.00012876861810813545,
+            -0.0004949999999999954,
+            -0.0036789550453967517
+          ]
+        },
+        "1": {
+          "min": [
+            -0.03302786132856183,
+            -0.0419548810472085,
+            -0.035721951511448725
+          ],
+          "max": [
+            0.03302786143455633,
+            0.041599731037595795,
+            0.03539858831541213
+          ],
+          "size": [
+            0.06605572276311816,
+            0.0835546120848043,
+            0.07112053982686085
+          ],
+          "center": [
+            5.299724895047042e-11,
+            -0.0001775750048063525,
+            -0.0001616815980182984
+          ]
+        }
+      },
+      "mass_kg": 0.025851445888000014,
+      "default_rotation": [
+        1.5707963267948966,
+        1.5707963267948966
+      ],
+      "default_rotation_axis": "z",
+      "stable_isolated_pose": {
+        "position": [
+          0.001565866960174328,
+          -8.224438527210863e-08,
+          0.03464621887118885
+        ],
+        "quat_wxyz": [
+          0.9997051427847109,
+          7.079593695606411e-07,
+          0.024282246362039125,
+          -9.555382178793045e-07
+        ],
+        "velocity_norm": 1.210630252242909e-15
+      },
+      "note": "Isolated collision-only inertia matching robosuite compiler, gravity settling; not robot acceptance. group 0 collision; group 1 visual.",
+      "default_collection_eligible": false,
+      "reason": "Deferred: compound offset geometry and stability require separate strategy validation."
+    },
+    {
+      "asset": "tomato_sauce",
+      "registered_class": "libero.libero.envs.objects.hope_objects.TomatoSauce",
+      "source_file": "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/envs/objects/hope_objects.py",
+      "source_sha256": "70ee607faf5dca4f69c5db96fbf79080990b7c39a0f08d99b074c67f0acbd62d",
+      "files_sha256": {
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/tomato_sauce/tomato_sauce.xml": "b13d88bc065d04481150832581812bd0cbc9e4c0efcabccda2dc8d58654ee32b",
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/tomato_sauce/texture_map.png": "9372cff38688004b69e7a1fc60ffa2576d6cf31a884de279d0d67bdd4a35c631",
+        "/aidata/Dts/vison-arm/third_party/LIBERO/libero/libero/assets/stable_hope_objects/tomato_sauce/visual/textured_vis.msh": "eeb9ee401b204db5ca5b98cf8d52274695b5562ee31f0affaca58a25a07cc2e4"
+      },
+      "loadable": true,
+      "expert_status": "candidate_no_strategy",
+      "geometry": [
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.0,
+            -0.00104,
+            -0.00235
+          ],
+          "quat_wxyz": [
+            0.5,
+            -0.5,
+            0.5,
+            0.5
+          ],
+          "size": [
+            0.01874,
+            0.02352,
+            0.03625
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02595,
+            -0.0,
+            -0.00209
+          ],
+          "quat_wxyz": [
+            0.7071067811865476,
+            0.7071067811865476,
+            0.0,
+            -0.0
+          ],
+          "size": [
+            0.00226,
+            0.01471,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.0247,
+            -0.0006,
+            -0.00209
+          ],
+          "quat_wxyz": [
+            0.7071067811865476,
+            0.7071067811865476,
+            0.0,
+            -0.0
+          ],
+          "size": [
+            0.00226,
+            0.01662,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.00012,
+            -0.0006,
+            -0.02325
+          ],
+          "quat_wxyz": [
+            0.5,
+            -0.5,
+            0.5,
+            0.5
+          ],
+          "size": [
+            0.00421,
+            0.01985,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.00012,
+            -0.0006,
+            0.01776
+          ],
+          "quat_wxyz": [
+            0.5,
+            -0.5,
+            0.5,
+            0.5
+          ],
+          "size": [
+            0.00421,
+            0.01985,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.00012,
+            -0.0006,
+            -0.03162
+          ],
+          "quat_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            -0.5
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.00012,
+            -0.0006,
+            0.02575
+          ],
+          "quat_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            -0.5
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.02944,
+            -0.0006,
+            -0.00291
+          ],
+          "quat_wxyz": [
+            0.000299998607379697,
+            0.000299998607379697,
+            -0.7071067175475252,
+            0.7071067175475252
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.0292,
+            -0.0006,
+            -0.00286
+          ],
+          "quat_wxyz": [
+            0.7071067175475252,
+            0.7071067175475252,
+            0.000299998607379697,
+            -0.000299998607379697
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02685,
+            -0.0006,
+            0.00853
+          ],
+          "quat_wxyz": [
+            0.1214092860912149,
+            -0.1214092860912149,
+            0.6966059038300074,
+            0.6966059038300074
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.02626,
+            -0.0006,
+            -0.01619
+          ],
+          "quat_wxyz": [
+            0.6863843178514095,
+            0.6863843178514095,
+            -0.16993106898873805,
+            0.16993106898873805
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.01937,
+            -0.0006,
+            -0.02393
+          ],
+          "quat_wxyz": [
+            0.30330228918266644,
+            -0.30330228918266644,
+            0.6387548210202051,
+            0.6387548210202051
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.00969,
+            -0.0006,
+            -0.03023
+          ],
+          "quat_wxyz": [
+            0.41277954478696904,
+            -0.41277954478696904,
+            0.5741193668615113,
+            0.5741193668615113
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.0127,
+            -0.0006,
+            0.02274
+          ],
+          "quat_wxyz": [
+            0.41277954478696904,
+            -0.41277954478696904,
+            0.5741193668615113,
+            0.5741193668615113
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.0124,
+            -0.0006,
+            -0.02883
+          ],
+          "quat_wxyz": [
+            0.6031788703676693,
+            0.6031788703676693,
+            0.36901930890128537,
+            -0.36901930890128537
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02211,
+            -0.0006,
+            -0.02076
+          ],
+          "quat_wxyz": [
+            0.6513726690049794,
+            0.6513726690049794,
+            0.27516112747502974,
+            -0.27516112747502974
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02745,
+            -0.00099,
+            -0.01027
+          ],
+          "quat_wxyz": [
+            0.052049888686227085,
+            0.052049888686227085,
+            -0.7051884918855039,
+            0.7051884918855039
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.027,
+            -0.0006,
+            0.00886
+          ],
+          "quat_wxyz": [
+            0.694962055909291,
+            0.694962055909291,
+            0.13049038603028,
+            -0.13049038603028
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.02005,
+            -0.0006,
+            0.01808
+          ],
+          "quat_wxyz": [
+            0.65572147189964,
+            0.65572147189964,
+            0.2646305940169611,
+            -0.2646305940169611
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            -0.01084,
+            -0.0006,
+            0.02397
+          ],
+          "quat_wxyz": [
+            0.5620407823613135,
+            -0.5620407823613135,
+            0.42908059728060716,
+            0.42908059728060716
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02211,
+            -0.0006,
+            -0.02076
+          ],
+          "quat_wxyz": [
+            0.6513726690049794,
+            0.6513726690049794,
+            0.27516112747502974,
+            -0.27516112747502974
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.0127,
+            -0.0006,
+            0.02274
+          ],
+          "quat_wxyz": [
+            0.41277954478696904,
+            -0.41277954478696904,
+            0.5741193668615113,
+            0.5741193668615113
+          ],
+          "size": [
+            0.00177,
+            0.00694,
+            0.0376
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02305,
+            -0.00037,
+            0.01722
+          ],
+          "quat_wxyz": [
+            0.6633284793212042,
+            0.6633284793212042,
+            -0.24493943847698094,
+            0.24493943847698094
+          ],
+          "size": [
+            0.0011,
+            0.00624,
+            0.0375
+          ],
+          "contact": true
+        },
+        {
+          "group": 0,
+          "type": 6,
+          "pos": [
+            0.02305,
+            -0.00037,
+            0.01722
+          ],
+          "quat_wxyz": [
+            0.6633284793212042,
+            0.6633284793212042,
+            -0.24493943847698094,
+            0.24493943847698094
+          ],
+          "size": [
+            0.0011,
+            0.00624,
+            0.0375
+          ],
+          "contact": true
+        },
+        {
+          "group": 1,
+          "type": 7,
+          "pos": [
+            2.418728083651898e-05,
+            0.00025589387215309826,
+            -0.002019964002673447
+          ],
+          "quat_wxyz": [
+            0.6955733570506323,
+            0.7078854685432575,
+            -0.09169836944458507,
+            0.08165339814001732
+          ],
+          "size": [
+            0.0338826590136368,
+            0.0372194748104457,
+            0.042292738592200854
+          ],
+          "contact": false
+        }
+      ],
+      "bounds_local_m": {
+        "0": {
+          "min": [
+            -0.031215888120213517,
+            -0.03859,
+            -0.034117910090793506
+          ],
+          "max": [
+            0.030975888120213513,
+            0.03760000000000001,
+            0.02752
+          ],
+          "size": [
+            0.06219177624042703,
+            0.07619000000000001,
+            0.0616379100907935
+          ],
+          "center": [
+            -0.00012000000000000205,
+            -0.0004949999999999954,
+            -0.0032989550453967533
+          ]
+        },
+        "1": {
+          "min": [
+            -0.03323490067625846,
+            -0.04142355871620816,
+            -0.035139946351224055
+          ],
+          "max": [
+            0.03323489614815179,
+            0.041423147866159346,
+            0.035058261017932475
+          ],
+          "size": [
+            0.06646979682441025,
+            0.08284670658236751,
+            0.07019820736915652
+          ],
+          "center": [
+            -2.2640533337003887e-09,
+            -2.054250244076794e-07,
+            -4.084266664578992e-05
+          ]
+        }
+      },
+      "mass_kg": 0.026632782592000012,
+      "default_rotation": [
+        1.5707963267948966,
+        1.5707963267948966
+      ],
+      "default_rotation_axis": "z",
+      "stable_isolated_pose": {
+        "position": [
+          0.0016625356184475446,
+          -1.203108855202247e-07,
+          0.03386865338748743
+        ],
+        "quat_wxyz": [
+          0.9996642957629105,
+          9.656576981914064e-07,
+          0.02590937621134382,
+          5.004026246003687e-07
+        ],
+        "velocity_norm": 2.287519853641697e-15
+      },
+      "note": "Isolated collision-only inertia matching robosuite compiler, gravity settling; not robot acceptance. group 0 collision; group 1 visual.",
+      "default_collection_eligible": false,
+      "reason": "Deferred: compound offset geometry and stability require separate strategy validation."
+    }
+  ],
+  "audit_correction": "Raw XML visual geoms also contribute mass unless compiler inertiagrouprange=0 0; v3 matches installed robosuite. Earlier audit retained.",
+  "primitive_targets": [
+    {
+      "asset": "box",
+      "status": "verified_bounded_configurations",
+      "half_size_range_m": [
+        0.015,
+        0.025
+      ],
+      "verification_manifest": "configs/grasp-verification.json"
+    },
+    {
+      "asset": "cylinder",
+      "status": "verified_bounded_configurations",
+      "half_size_range_m": [
+        0.015,
+        0.025
+      ],
+      "verification_manifest": "configs/grasp-verification.json"
+    }
+  ]
+}

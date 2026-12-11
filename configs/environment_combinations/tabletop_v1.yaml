@@ -1,0 +1,73 @@
+# 开发候选配置；静态合法不代表已通过物理抓取验证。
+version: 1
+name: tabletop_combinations_v1
+scene_prefix: combo_v1
+combination_seed: 20261029
+object_counts: [3, 4, 5, 6, 7]
+table_styles: [base, blue, warm]
+instruction: Grasp the masked object and lift it above the table.
+
+# 60模板 × 64初态 = 3840个场景初态；同初态全部目标必须保持同一split。
+initial_states:
+  seed_base: 200000
+  count: 64
+  split_counts: {debug: 4, train: 48, validation: 6, test: 6}
+  collection_splits: [debug, train]
+
+placement:
+  # 米，相对桌面中心。跨模板随机选择/分配槽位，每次reset在槽位附近采样。
+  slots_xy: [[-0.18, -0.20], [-0.18, 0.0], [-0.18, 0.20],
+             [0.0, -0.20], [0.0, 0.0], [0.0, 0.20],
+             [0.18, -0.20], [0.18, 0.0], [0.18, 0.20]]
+  jitter_xy_m: 0.015
+  minimum_separation_m: 0.12
+  minimum_targets: 2
+  # 只随机绕竖直轴yaw；不随机roll/pitch，不在reset后搬动物体。
+  target_yaw_range_rad: [-3.141592653589793, 3.141592653589793]
+  native_distractor_yaw: asset_default
+
+appearance:
+  floor_styles: [light-gray, wood-plank, dark]
+  wall_styles: [light-blue, dark-gray-plaster, white]
+
+# 专家名必须已注册。以下是同一专家内部不同的几何分支，不是4种独立策略。
+expert_by_asset:
+  box: {expert: geometry-fsm-v4, plugins: [], geometry_branch: oriented_box}
+  cylinder: {expert: geometry-fsm-v4, plugins: [], geometry_branch: upright_cylinder}
+  butter: {expert: geometry-fsm-v4, plugins: [], geometry_branch: thin_box_offset}
+  cream_cheese: {expert: geometry-fsm-v4, plugins: [], geometry_branch: thin_box_offset}
+
+# 基元size为半尺寸（圆柱为半径、半高），单位米；原生资产不缩放或重新着色。
+object_sets:
+  color_primitives:
+    - {name: box_red, role: target, asset: box, size: [0.02, 0.02, 0.02], rgba: [0.9, 0.12, 0.12, 1]}
+    - {name: box_blue, role: target, asset: box, size: [0.02, 0.02, 0.02], rgba: [0.12, 0.25, 0.9, 1]}
+    - {name: box_yellow, role: target, asset: box, size: [0.02, 0.02, 0.02], rgba: [0.95, 0.8, 0.08, 1]}
+    - {name: cylinder_green, role: target, asset: cylinder, size: [0.02, 0.022], rgba: [0.12, 0.75, 0.25, 1]}
+    - {name: cylinder_purple, role: target, asset: cylinder, size: [0.02, 0.022], rgba: [0.6, 0.15, 0.8, 1]}
+    - {name: box_orange, role: target, asset: box, size: [0.02, 0.02, 0.02], rgba: [0.95, 0.4, 0.08, 1]}
+    - {name: cylinder_cyan, role: target, asset: cylinder, size: [0.02, 0.022], rgba: [0.08, 0.75, 0.85, 1]}
+  varied_geometry:
+    - {name: box_small_red, role: target, asset: box, size: [0.015, 0.018, 0.016], rgba: [0.9, 0.12, 0.12, 1]}
+    - {name: box_long_blue, role: target, asset: box, size: [0.025, 0.015, 0.02], rgba: [0.12, 0.25, 0.9, 1]}
+    - {name: box_tall_yellow, role: target, asset: box, size: [0.018, 0.018, 0.025], rgba: [0.95, 0.8, 0.08, 1]}
+    - {name: box_wide_purple, role: target, asset: box, size: [0.025, 0.022, 0.015], rgba: [0.6, 0.15, 0.8, 1]}
+    - {name: cylinder_tall_green, role: target, asset: cylinder, size: [0.015, 0.025], rgba: [0.12, 0.75, 0.25, 1]}
+    - {name: cylinder_wide_cyan, role: target, asset: cylinder, size: [0.025, 0.016], rgba: [0.08, 0.75, 0.85, 1]}
+    - {name: cylinder_medium_orange, role: target, asset: cylinder, size: [0.02, 0.02], rgba: [0.95, 0.4, 0.08, 1]}
+  native_clutter:
+    - {name: box_red, role: target, asset: box, size: [0.018, 0.022, 0.02], rgba: [0.9, 0.12, 0.12, 1]}
+    - {name: cylinder_green, role: target, asset: cylinder, size: [0.02, 0.022], rgba: [0.12, 0.75, 0.25, 1]}
+    - {name: butter_target, role: target, asset: butter, size: null, rgba: null}
+    - {name: cream_cheese_target, role: target, asset: cream_cheese, size: null, rgba: null}
+    - {name: pudding_obstacle, role: distractor, asset: chocolate_pudding, size: null, rgba: null}
+    - {name: soup_obstacle, role: distractor, asset: alphabet_soup, size: null, rgba: null}
+    - {name: sauce_obstacle, role: distractor, asset: tomato_sauce, size: null, rgba: null}
+  mixed_grasp_geometry:
+    - {name: box_long_red, role: target, asset: box, size: [0.025, 0.015, 0.02], rgba: [0.9, 0.12, 0.12, 1]}
+    - {name: box_small_blue, role: target, asset: box, size: [0.015, 0.017, 0.018], rgba: [0.12, 0.25, 0.9, 1]}
+    - {name: box_large_yellow, role: target, asset: box, size: [0.024, 0.022, 0.024], rgba: [0.95, 0.8, 0.08, 1]}
+    - {name: cylinder_tall_green, role: target, asset: cylinder, size: [0.016, 0.025], rgba: [0.12, 0.75, 0.25, 1]}
+    - {name: cylinder_wide_purple, role: target, asset: cylinder, size: [0.025, 0.017], rgba: [0.6, 0.15, 0.8, 1]}
+    - {name: butter_target, role: target, asset: butter, size: null, rgba: null}
+    - {name: cream_cheese_target, role: target, asset: cream_cheese, size: null, rgba: null}

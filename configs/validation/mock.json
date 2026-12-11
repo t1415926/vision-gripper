@@ -1,0 +1,1 @@
+{"backend":"mock","scene":{"target":"mock_a","control_hz":20,"max_steps":8},"model":{"adapter":"mock","chunk_size":3},"execute_steps":2,"max_steps":8,"control_hz":20,"empty_mask_policy":"continue","noise_seed":100000,"warmup_queries":1,"inputs":["wrist_rgb","target_mask","joint_pos","gripper_qpos","instruction"]}

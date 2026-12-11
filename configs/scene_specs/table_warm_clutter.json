@@ -1,0 +1,113 @@
+{
+  "scene_id": "table_warm_clutter",
+  "table_style": "warm",
+  "floor_style": "wood-plank",
+  "wall_style": "yellow-linen",
+  "jitter_xy_m": 0.01,
+  "minimum_separation_m": 0.12,
+  "objects": [
+    {
+      "name": "block_small",
+      "role": "target",
+      "asset": "box",
+      "xy": [
+        -0.12,
+        -0.13
+      ],
+      "size": [
+        0.015,
+        0.018,
+        0.018
+      ],
+      "rgba": [
+        0.2,
+        0.3,
+        0.85,
+        1
+      ]
+    },
+    {
+      "name": "block_large",
+      "role": "target",
+      "asset": "box",
+      "xy": [
+        -0.12,
+        0.13
+      ],
+      "size": [
+        0.025,
+        0.02,
+        0.025
+      ],
+      "rgba": [
+        0.9,
+        0.6,
+        0.1,
+        1
+      ]
+    },
+    {
+      "name": "chocolate_pudding_1",
+      "role": "distractor",
+      "asset": "chocolate_pudding",
+      "xy": [
+        0.16,
+        0
+      ],
+      "size": null,
+      "rgba": null
+    }
+  ],
+  "initial_seeds": [
+    6000,
+    6001,
+    6002,
+    6003,
+    6004,
+    6005,
+    6006,
+    6007,
+    6008,
+    6009,
+    6010,
+    6011,
+    6012,
+    6013,
+    6014,
+    6015,
+    6016,
+    6017,
+    6018,
+    6019
+  ],
+  "splits": {
+    "debug": [
+      0,
+      1
+    ],
+    "train": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "validation": [
+      14,
+      15,
+      16
+    ],
+    "test": [
+      17,
+      18,
+      19
+    ]
+  }
+}

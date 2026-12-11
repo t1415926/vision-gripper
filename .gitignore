@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+*.h5
+*.hdf5
+*.safetensors
+*.pt
+*.pth
+checkpoints/
+outputs/
+assets/

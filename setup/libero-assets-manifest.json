@@ -1,0 +1,3515 @@
+{
+  "sha": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "tree": [
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet.xml",
+      "type": "blob",
+      "sha": "b013a18cbb3f74d25ce7bddc8c8fead049e617f2",
+      "size": 3442
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base.mtl",
+      "type": "blob",
+      "sha": "9813ccd2b1c415c1fe8037b26751fe1392302325",
+      "size": 455
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base.obj",
+      "type": "blob",
+      "sha": "a427f87ee90a2300d371d274f61bf7872358ee6e",
+      "size": 84367
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base.xml",
+      "type": "blob",
+      "sha": "fb9b2c3815b55f26b6b66fe637d368f9c211728c",
+      "size": 1678
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base_col.obj",
+      "type": "blob",
+      "sha": "eb1fbec254e9e11be0f45071cf1d4968e5b14f05",
+      "size": 2867
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_base/visual/basin_faucet_base_vis.msh",
+      "type": "blob",
+      "sha": "0260de8c23fc501240b3b148a7f7704c11558db4",
+      "size": 108664
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable.mtl",
+      "type": "blob",
+      "sha": "c3196bf5d95ce14b880444ca1a456ed73c9d248c",
+      "size": 259
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable.obj",
+      "type": "blob",
+      "sha": "e4af52b1d21b358551d6453567d495868d6fb05e",
+      "size": 34282
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable.xml",
+      "type": "blob",
+      "sha": "85021f4d478458da039b974aecf99b0ae86e7b1e",
+      "size": 1468
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable_col.obj",
+      "type": "blob",
+      "sha": "43248169bd08e4b8c4c390dfc5ef16626332c05c",
+      "size": 1914
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_movable/visual/basin_faucet_movable_vis.msh",
+      "type": "blob",
+      "sha": "dd00d30cd6d4bfe19fa15dca34888efcc2f73463",
+      "size": 46672
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/basin_faucet/ceramic.png",
+      "type": "blob",
+      "sha": "cbfbd3543e08d1d0a4d66746a58b04d1ecc9066c",
+      "size": 1442030
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/faucet.xml",
+      "type": "blob",
+      "sha": "01df1fcbe1119b389768aadbb90345af3dd2571d",
+      "size": 3128
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove.xml",
+      "type": "blob",
+      "sha": "b64cb1d72dedd7dbc1b64e29d1368846d14da80a",
+      "size": 7180
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/button_dark_texture.png",
+      "type": "blob",
+      "sha": "8a9188ebe9e62a8f919acdc1948fa2024c93fc0b",
+      "size": 156406
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/metal.png",
+      "type": "blob",
+      "sha": "3624f17479ea4fa6e9fbe1678a2b8455d4a8afa2",
+      "size": 196878
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/steel-scratched.png",
+      "type": "blob",
+      "sha": "b32060b8b05234d4c4cb81f8985e4640db41843c",
+      "size": 391216
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_burner/burnerplate.stl",
+      "type": "blob",
+      "sha": "46740b572af7ae501a1e520460d8494af07d54f3",
+      "size": 35284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/steel-scratched.png",
+      "type": "blob",
+      "sha": "b32060b8b05234d4c4cb81f8985e4640db41843c",
+      "size": 391216
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/stove_knob_base.mtl",
+      "type": "blob",
+      "sha": "1b2ad651492e61c775026ee325c8fb6163f265bf",
+      "size": 251
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/stove_knob_base.obj",
+      "type": "blob",
+      "sha": "c6e0744a307b701c00519c7734f64189948374ec",
+      "size": 7395
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/stove_knob_base.xml",
+      "type": "blob",
+      "sha": "af75c8cd795c607da917f3261535b64e52dfbdfb",
+      "size": 4197
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/stove_knob_base_col.obj",
+      "type": "blob",
+      "sha": "f71f74b19a21185f2400b3a3545417a0d1a89895",
+      "size": 13281
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/visual/stove_knob_base_vis.msh",
+      "type": "blob",
+      "sha": "35c6f02defaa7e977b2600730802bdfb21435b7a",
+      "size": 13408
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/button_dark_texture.png",
+      "type": "blob",
+      "sha": "8a9188ebe9e62a8f919acdc1948fa2024c93fc0b",
+      "size": 156406
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/steel-scratched.png",
+      "type": "blob",
+      "sha": "b32060b8b05234d4c4cb81f8985e4640db41843c",
+      "size": 391216
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/stove_knob_button.mtl",
+      "type": "blob",
+      "sha": "629d6eb5f518f79b355f5c3fce6972e30a487cc1",
+      "size": 257
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/stove_knob_button.obj",
+      "type": "blob",
+      "sha": "cf1a149774bfd5ac48ec72670148244e4d1a938e",
+      "size": 36265
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/stove_knob_button.xml",
+      "type": "blob",
+      "sha": "663288fa6905bb924da023ddf2f3545ebc943375",
+      "size": 5154
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/stove_knob_button_col.obj",
+      "type": "blob",
+      "sha": "1c9ffd7e0409b6d427716927623e2459d9fd1582",
+      "size": 17251
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/visual/stove_knob_button_vis.msh",
+      "type": "blob",
+      "sha": "6cfac06573063313b1bbf565be497e0764dc99ee",
+      "size": 34792
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/faucet/faucetbase.stl",
+      "type": "blob",
+      "sha": "ea2cbb42aec6e9cc90ad13aa177af60f54db98b8",
+      "size": 28884
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/faucet/faucethandle1.stl",
+      "type": "blob",
+      "sha": "cc768c41deb0d19613d0c227c050a8b4c8c96c08",
+      "size": 6484
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/faucet/faucethead.stl",
+      "type": "blob",
+      "sha": "4472d8fa9babc92e72aed091ede4f31bc9a0863b",
+      "size": 12884
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/microwave/micro.stl",
+      "type": "blob",
+      "sha": "6ed68021611282d23877e12e459b069f1b870fb7",
+      "size": 14484
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/microwave/microbutton.stl",
+      "type": "blob",
+      "sha": "2d7f1e331fa0bebfb4d63bf9112544a494d726bc",
+      "size": 5484
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/microwave/microdoor.stl",
+      "type": "blob",
+      "sha": "fa8c5485aae408445e6cbe8b9d74d8296330f3b5",
+      "size": 6484
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/microwave/microefeet.stl",
+      "type": "blob",
+      "sha": "98e7069b093a1cee33c7cdd16543e279cf7228c7",
+      "size": 7284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/microwave/microfeet.stl",
+      "type": "blob",
+      "sha": "a5162995d483bb128115dc373b47474288adc03d",
+      "size": 7284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/microwave/microhandle.stl",
+      "type": "blob",
+      "sha": "ed31a707e48a7c97ab45ee06277372be436c4a6c",
+      "size": 8284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/microwave/microwindow.stl",
+      "type": "blob",
+      "sha": "07d3c85b182f6b25099a4303d23800859daac303",
+      "size": 684
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/window_base.stl",
+      "type": "blob",
+      "sha": "8d880199346ed2c97e92e54ef18e7f4386a4cf66",
+      "size": 2284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/window_frame.stl",
+      "type": "blob",
+      "sha": "a0f4f8a8c0028b2a68a2fa80aa5fcf4a9d0e5a3d",
+      "size": 6484
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/window_h_base.stl",
+      "type": "blob",
+      "sha": "c9dcfa88e6e1a5811b235c16321c5c072e5a40df",
+      "size": 2284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/window_h_frame.stl",
+      "type": "blob",
+      "sha": "b6008246d5481f115be285951e2cd633b754a5f1",
+      "size": 6484
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/windowa_frame.stl",
+      "type": "blob",
+      "sha": "2eb2eb550a6ee212ff2317d406e9cee09218ece3",
+      "size": 7684
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/windowa_glass.stl",
+      "type": "blob",
+      "sha": "f44bd3127738377d6611efa3bf58f7ec5d7298df",
+      "size": 684
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/windowa_h_frame.stl",
+      "type": "blob",
+      "sha": "12cb48c8f960fee375ee2760f9dcf45c11ce6fd5",
+      "size": 7684
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/windowa_h_glass.stl",
+      "type": "blob",
+      "sha": "4c329c6bc91c1ea08472fabd7e79bd61e9e483a7",
+      "size": 684
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/windowb_frame.stl",
+      "type": "blob",
+      "sha": "6ca31585c7776fb0847f77fc64177101f89a6fda",
+      "size": 8284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/windowb_glass.stl",
+      "type": "blob",
+      "sha": "c8e311622419302d2e8b75ad13b76ed38a339982",
+      "size": 684
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/windowb_h_frame.stl",
+      "type": "blob",
+      "sha": "725827171d927975cf395d5b3e6a51e19fed4f91",
+      "size": 8284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/meshes/window/windowb_h_glass.stl",
+      "type": "blob",
+      "sha": "fefd5c1af5e2f7bad39f950574aa2cf84b3f687b",
+      "size": 684
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/microwave.xml",
+      "type": "blob",
+      "sha": "14a1522a333c54e6bc74c779fcbfba2ac79e1a0f",
+      "size": 4442
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/microwave/micro.stl",
+      "type": "blob",
+      "sha": "6ed68021611282d23877e12e459b069f1b870fb7",
+      "size": 14484
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/microwave/microbutton.stl",
+      "type": "blob",
+      "sha": "2d7f1e331fa0bebfb4d63bf9112544a494d726bc",
+      "size": 5484
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/microwave/microdoor.stl",
+      "type": "blob",
+      "sha": "fa8c5485aae408445e6cbe8b9d74d8296330f3b5",
+      "size": 6484
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/microwave/microefeet.stl",
+      "type": "blob",
+      "sha": "98e7069b093a1cee33c7cdd16543e279cf7228c7",
+      "size": 7284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/microwave/microfeet.stl",
+      "type": "blob",
+      "sha": "a5162995d483bb128115dc373b47474288adc03d",
+      "size": 7284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/microwave/microhandle.stl",
+      "type": "blob",
+      "sha": "ed31a707e48a7c97ab45ee06277372be436c4a6c",
+      "size": 8284
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/microwave/microwindow.stl",
+      "type": "blob",
+      "sha": "07d3c85b182f6b25099a4303d23800859daac303",
+      "size": 684
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet.xml",
+      "type": "blob",
+      "sha": "c7d37911571ae698978f58efce9a32d14551641c",
+      "size": 11895
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/base/base.xml",
+      "type": "blob",
+      "sha": "9017625db77f6da9188f72ffabb446774662ad57",
+      "size": 2236
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/base/base_col.obj",
+      "type": "blob",
+      "sha": "1a130dc141ae9f1d141e64a86b691ee4a494e54f",
+      "size": 5648
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/base/base_vis.mtl",
+      "type": "blob",
+      "sha": "6d3320726e01b4c86efa72bfb0f65c5054931ff6",
+      "size": 231
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/base/base_vis.obj",
+      "type": "blob",
+      "sha": "6e81834969435175a46c024fa98d1b8812f85e3a",
+      "size": 8639
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/base/base_vis.xml",
+      "type": "blob",
+      "sha": "982355a5ba3d51919943d34d4605b8ed8ba6a511",
+      "size": 2246
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/base/dark-wood.png",
+      "type": "blob",
+      "sha": "69e773595dd8f66229da7c3cc5b2a9dae9afff9a",
+      "size": 239227
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/base/visual/base_vis_vis.msh",
+      "type": "blob",
+      "sha": "4026619bd9a5c6ba825b47030380aa69d4743c94",
+      "size": 10384
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_high/drawer_high.mtl",
+      "type": "blob",
+      "sha": "05a115df4a7c85854b01aecdacd8723c47c70b0d",
+      "size": 418
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_high/drawer_high.obj",
+      "type": "blob",
+      "sha": "75c4edbb7cb03eb5fbbe15b7703ae2224fbe3773",
+      "size": 95383
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_high/drawer_high.xml",
+      "type": "blob",
+      "sha": "9456933fd47053ee964098675deab3363ad901c3",
+      "size": 3206
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_high/drawer_high_col.obj",
+      "type": "blob",
+      "sha": "3fad6e2877d9f92627ef69c576a32b8bd38a3d52",
+      "size": 9516
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_high/visual/drawer_high_vis.msh",
+      "type": "blob",
+      "sha": "9667e62c74a9273da82918ecd956768112603944",
+      "size": 155104
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_low/drawer_low.mtl",
+      "type": "blob",
+      "sha": "ccea7e0493e9e42e1d5bb9824a9eca8e4f107919",
+      "size": 417
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_low/drawer_low.obj",
+      "type": "blob",
+      "sha": "b5f7d793529d2c415fa250962ab1ad90900ab917",
+      "size": 96112
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_low/drawer_low.xml",
+      "type": "blob",
+      "sha": "3add0b3e46a0ade30c1bc0b68ff6163e42f3af24",
+      "size": 3208
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_low/drawer_low_col.obj",
+      "type": "blob",
+      "sha": "e5d091cf59300f3e72224719b38a6aaba17462e0",
+      "size": 9593
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_low/visual/drawer_low_vis.msh",
+      "type": "blob",
+      "sha": "15bcca84598be81e4214c942578e0f716e714b6c",
+      "size": 155104
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_middle/drawer_middle.mtl",
+      "type": "blob",
+      "sha": "f2bd1014d48f5dd7c30c41dfec2d9c1eb432c370",
+      "size": 420
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_middle/drawer_middle.obj",
+      "type": "blob",
+      "sha": "0bba74bddbbc62676c3851dd247b9149eb5fef9c",
+      "size": 95595
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_middle/drawer_middle.xml",
+      "type": "blob",
+      "sha": "6e5f634cbe7e654fb8510b056a09d166d1210ffb",
+      "size": 3226
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_middle/drawer_middle_col.obj",
+      "type": "blob",
+      "sha": "7e842f90d08815eeccbc147e4aa19d1172b29092",
+      "size": 9578
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_cabinet/drawer_middle/visual/drawer_middle_vis.msh",
+      "type": "blob",
+      "sha": "a29ce98059517fb2445dcb91990a16de124620f6",
+      "size": 155104
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge.xml",
+      "type": "blob",
+      "sha": "b7ba0481e9c03d578413489a718fff0632182559",
+      "size": 6713
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/base/base.mtl",
+      "type": "blob",
+      "sha": "8f64e45e2c17a6da0b600de06bea5f418b28c5f5",
+      "size": 968
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/base/base.obj",
+      "type": "blob",
+      "sha": "c9e61548ab14d200cda18e09fa4d0d0222472f43",
+      "size": 265129
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/base/base.xml",
+      "type": "blob",
+      "sha": "db8cabfbd6c32a85dbd40e9eb8cfaa4ade6f8525",
+      "size": 3628
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/base/base_col.obj",
+      "type": "blob",
+      "sha": "2e0c2fb092a3fc477ee8eaf629425f1327b62bd5",
+      "size": 11530
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/base/visual/base_layers_vis.msh",
+      "type": "blob",
+      "sha": "367ea7631e154f6ad67e34632c6c1f1ff7fff357",
+      "size": 13624
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/base/visual/base_vis.msh",
+      "type": "blob",
+      "sha": "d88c1844f89e8cb22fda77c1570df3a182f47ee3",
+      "size": 410848
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/door/door.mtl",
+      "type": "blob",
+      "sha": "f4beff40b6c9aad244d19167b1000289e84efda8",
+      "size": 606
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/door/door.obj",
+      "type": "blob",
+      "sha": "42de189d897dcaf2ef13a55aa8f904e1ac997b42",
+      "size": 7249
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/door/door.xml",
+      "type": "blob",
+      "sha": "058703c5fa3d05aa1f204dd1621ec40183d41a83",
+      "size": 2204
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/door/door_col.obj",
+      "type": "blob",
+      "sha": "85f5874b8945911091ef113739cd34d514c2dd9e",
+      "size": 5671
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/door/visual/door_vis.msh",
+      "type": "blob",
+      "sha": "2be7857eb3bdaaa1f3e6423a021600d128b32c4a",
+      "size": 14704
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/short_fridge/metal.png",
+      "type": "blob",
+      "sha": "3624f17479ea4fa6e9fbe1678a2b8455d4a8afa2",
+      "size": 196878
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/slide_cabinet.xml",
+      "type": "blob",
+      "sha": "5d444be0084c755491caf7aaba5d1b29cd9a891b",
+      "size": 3738
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/textures/metal1.png",
+      "type": "blob",
+      "sha": "f16a3140ad0ea856b1813ad8b7810d736bcd1bd4",
+      "size": 289552
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/textures/metal2.png",
+      "type": "blob",
+      "sha": "2170daa616b9b6f5a4ad9989c076415bd27a4bed",
+      "size": 228486
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/white_cabinet.xml",
+      "type": "blob",
+      "sha": "01acc4c96feb075ecd1ffbba452599416f2f6aca",
+      "size": 14365
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/white_cabinet/metal.png",
+      "type": "blob",
+      "sha": "3624f17479ea4fa6e9fbe1678a2b8455d4a8afa2",
+      "size": 196878
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_base/visual/white_cabinet_base_vis.msh",
+      "type": "blob",
+      "sha": "e8d8a999b50da6c7f2b4896bab59a19749be4f32",
+      "size": 21400
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_bottom/visual/white_cabinet_bottom_vis.msh",
+      "type": "blob",
+      "sha": "26ffd95a0eebcc7abf96f4afb106ec1311116478",
+      "size": 9088
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_bottom_handle/visual/white_cabinet_bottom_handle_vis.msh",
+      "type": "blob",
+      "sha": "af2f7d708366aae9fc6d878d7bea1493b6d9c755",
+      "size": 40192
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_middle/visual/white_cabinet_middle_vis.msh",
+      "type": "blob",
+      "sha": "74bc8594b02936b1b652ba6abb43d3973da15a0b",
+      "size": 9088
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_middle_handle/visual/white_cabinet_middle_handle_vis.msh",
+      "type": "blob",
+      "sha": "e14ba760bcc35281e8a15c2d49a689ceb94e6b2f",
+      "size": 40192
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_top/visual/white_cabinet_top_vis.msh",
+      "type": "blob",
+      "sha": "e47e2966277288ffc240ddb9b6fbba835f03ef9c",
+      "size": 9088
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_top_handle/visual/white_cabinet_top_handle_vis.msh",
+      "type": "blob",
+      "sha": "cb4cc931e5349e12ba23554af9bef8fb4a9f80b3",
+      "size": 40192
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/white_cabinet/white_wood.png",
+      "type": "blob",
+      "sha": "db16c124ecfda34e5af4a3cf004ecd4c5b1a0afa",
+      "size": 2209978
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/window.xml",
+      "type": "blob",
+      "sha": "bd77f163a1e9ab804a655669fc67076bc5aa73af",
+      "size": 6773
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet.xml",
+      "type": "blob",
+      "sha": "25be7cb2b37dafb6272c6b1f9561eb9b841fdf4c",
+      "size": 14435
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/dark_fine_wood.png",
+      "type": "blob",
+      "sha": "2f598560d3b90873598667c259d958fcc4648be7",
+      "size": 42358
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/metal.png",
+      "type": "blob",
+      "sha": "3624f17479ea4fa6e9fbe1678a2b8455d4a8afa2",
+      "size": 196878
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/dark_fine_wood.png",
+      "type": "blob",
+      "sha": "2f598560d3b90873598667c259d958fcc4648be7",
+      "size": 42358
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/visual/wooden_cabinet_base_vis.msh",
+      "type": "blob",
+      "sha": "e8d8a999b50da6c7f2b4896bab59a19749be4f32",
+      "size": 21400
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base.mtl",
+      "type": "blob",
+      "sha": "19ffce7e5647580c08c4424edf3abea218d16f0c",
+      "size": 493
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base.obj",
+      "type": "blob",
+      "sha": "490e9d18a3d4352b0ca33c99d50fad85e91b1d86",
+      "size": 14231
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base.xml",
+      "type": "blob",
+      "sha": "d0933207c5330bab28e2db41f11c17fb5d71969b",
+      "size": 3037
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base_col.obj",
+      "type": "blob",
+      "sha": "2f8f50ebf2a6eefab21e41b1faeb4d3cec743a6d",
+      "size": 11202
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/dark_fine_wood.png",
+      "type": "blob",
+      "sha": "2f598560d3b90873598667c259d958fcc4648be7",
+      "size": 42358
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/visual/wooden_cabinet_bottom_vis.msh",
+      "type": "blob",
+      "sha": "26ffd95a0eebcc7abf96f4afb106ec1311116478",
+      "size": 9088
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.mtl",
+      "type": "blob",
+      "sha": "3c711c85a800416c1ea8191ed1cbdf2fabb7bdfd",
+      "size": 252
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.obj",
+      "type": "blob",
+      "sha": "818a91e25119fffdac887617d2c0763d7e638503",
+      "size": 5341
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.xml",
+      "type": "blob",
+      "sha": "3788246076751e251d0f49c40afcc042353b3e45",
+      "size": 2350
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom_col.obj",
+      "type": "blob",
+      "sha": "af403f737ecef2c9b01ae72e9d3fec520bf546fd",
+      "size": 5609
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/dark_fine_wood.png",
+      "type": "blob",
+      "sha": "2f598560d3b90873598667c259d958fcc4648be7",
+      "size": 42358
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/visual/wooden_cabinet_bottom_handle_vis.msh",
+      "type": "blob",
+      "sha": "af2f7d708366aae9fc6d878d7bea1493b6d9c755",
+      "size": 40192
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.mtl",
+      "type": "blob",
+      "sha": "c46aae1cb8447f169997118df8deb2199c73d0ee",
+      "size": 437
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.obj",
+      "type": "blob",
+      "sha": "1f2cf2263dc8715737bc7b2f0dc2a2ba4fd1a608",
+      "size": 22912
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.xml",
+      "type": "blob",
+      "sha": "73c403305b30e076202dc8ef4cb2ea2acd705dae",
+      "size": 1704
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle_col.obj",
+      "type": "blob",
+      "sha": "dd2da7097c1cd32be86bf50762fcb6d6b54e5668",
+      "size": 2820
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/dark_fine_wood.png",
+      "type": "blob",
+      "sha": "2f598560d3b90873598667c259d958fcc4648be7",
+      "size": 42358
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/visual/wooden_cabinet_middle_vis.msh",
+      "type": "blob",
+      "sha": "74bc8594b02936b1b652ba6abb43d3973da15a0b",
+      "size": 9088
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.mtl",
+      "type": "blob",
+      "sha": "9c6f534eeda444ee74907625ffb1772d98311994",
+      "size": 252
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.obj",
+      "type": "blob",
+      "sha": "58996074a8ad9de5cc1fcd67d2144d079f4ec7a8",
+      "size": 5332
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.xml",
+      "type": "blob",
+      "sha": "095ce2ba4e5cfed3d8d32797760a91b4e803a1d1",
+      "size": 2350
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle_col.obj",
+      "type": "blob",
+      "sha": "8bc326bcd34d1fd107ee31f656c4ab940f44658e",
+      "size": 5609
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/metal.png",
+      "type": "blob",
+      "sha": "3624f17479ea4fa6e9fbe1678a2b8455d4a8afa2",
+      "size": 196878
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/visual/wooden_cabinet_middle_handle_vis.msh",
+      "type": "blob",
+      "sha": "e14ba760bcc35281e8a15c2d49a689ceb94e6b2f",
+      "size": 40192
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.mtl",
+      "type": "blob",
+      "sha": "711a33f5480ac1113ffc7e4f14cd3c71511eaab8",
+      "size": 437
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.obj",
+      "type": "blob",
+      "sha": "dac4a6638cbfddb772ebc1b4e3224772b8d06800",
+      "size": 22912
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.xml",
+      "type": "blob",
+      "sha": "30dc5a80b8c5d8a3ebdd5b8217394b18703671c6",
+      "size": 1695
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle_col.obj",
+      "type": "blob",
+      "sha": "202fffa3a424c5195e9a18ff81ee08d631ae8916",
+      "size": 2820
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/dark_fine_wood.png",
+      "type": "blob",
+      "sha": "2f598560d3b90873598667c259d958fcc4648be7",
+      "size": 42358
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/visual/wooden_cabinet_top_vis.msh",
+      "type": "blob",
+      "sha": "e47e2966277288ffc240ddb9b6fbba835f03ef9c",
+      "size": 9088
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.mtl",
+      "type": "blob",
+      "sha": "27e9ca508964c98db224d9b7cf5fa26dbf1a4aa1",
+      "size": 253
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.obj",
+      "type": "blob",
+      "sha": "e7102c3858c7bcadd16381e745680591fca22498",
+      "size": 5342
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.xml",
+      "type": "blob",
+      "sha": "53e6bb9d5cfef16f308dac8f77865016a448f506",
+      "size": 2326
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top_col.obj",
+      "type": "blob",
+      "sha": "aef64c1bc92bcec5e1fb2a64a29dc6ca604a8962",
+      "size": 5606
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/metal.png",
+      "type": "blob",
+      "sha": "3624f17479ea4fa6e9fbe1678a2b8455d4a8afa2",
+      "size": 196878
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/visual/wooden_cabinet_top_handle_vis.msh",
+      "type": "blob",
+      "sha": "cb4cc931e5349e12ba23554af9bef8fb4a9f80b3",
+      "size": 40192
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.mtl",
+      "type": "blob",
+      "sha": "6687ded9bb7e5e794cb7ed64a77f213d4c39bad3",
+      "size": 434
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.obj",
+      "type": "blob",
+      "sha": "6b3a88ba7562eee254108336a87ddb5aa5ba8b01",
+      "size": 22909
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.xml",
+      "type": "blob",
+      "sha": "fec28e2cdf3dcdbecb02d9597ebe62959f5f907c",
+      "size": 1671
+    },
+    {
+      "path": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle_col.obj",
+      "type": "blob",
+      "sha": "b27f829b01f62d43d5d393e62b1bf2fed67211e8",
+      "size": 2817
+    },
+    {
+      "path": "libero/libero/assets/scenes/black_book/black_book.mtl",
+      "type": "blob",
+      "sha": "816b86737f9684bfba4785c83d5217a3b6d7aa13",
+      "size": 657
+    },
+    {
+      "path": "libero/libero/assets/scenes/black_book/black_book.obj",
+      "type": "blob",
+      "sha": "34025c798161d9293fa521ad2781f8bcdda68764",
+      "size": 512689
+    },
+    {
+      "path": "libero/libero/assets/scenes/black_book/black_book.xml",
+      "type": "blob",
+      "sha": "572749cac2d61accd69de02b77f1e1c3f5089a02",
+      "size": 1094
+    },
+    {
+      "path": "libero/libero/assets/scenes/black_book/black_book_texture.png",
+      "type": "blob",
+      "sha": "0bfda0bbb5403a1927571069786a394444c58ce0",
+      "size": 186624
+    },
+    {
+      "path": "libero/libero/assets/scenes/black_book/collision/black_book_ch.stl",
+      "type": "blob",
+      "sha": "ed65ad7a26968e7a322ee67e34258d13ae5040df",
+      "size": 3884
+    },
+    {
+      "path": "libero/libero/assets/scenes/black_book/visual/black_book_vis.msh",
+      "type": "blob",
+      "sha": "0902de575bd80981db46b4e3955b244c5d2785ea",
+      "size": 773296
+    },
+    {
+      "path": "libero/libero/assets/scenes/coffee_table_seats/FabricLeatherBuffaloRustic001_COL_VAR1_4K.png",
+      "type": "blob",
+      "sha": "8d1bbd8fe562f516d7097502c93d2c6eb5ccf21b",
+      "size": 12825082
+    },
+    {
+      "path": "libero/libero/assets/scenes/coffee_table_seats/coffee_table_seats.mtl",
+      "type": "blob",
+      "sha": "dfd171b1c1f172a11283c76538cb7ef2435fedaa",
+      "size": 293
+    },
+    {
+      "path": "libero/libero/assets/scenes/coffee_table_seats/coffee_table_seats.obj",
+      "type": "blob",
+      "sha": "f90232a7940d323d7cf4bd7701618fdf9659abc8",
+      "size": 1633914
+    },
+    {
+      "path": "libero/libero/assets/scenes/coffee_table_seats/coffee_table_seats.xml",
+      "type": "blob",
+      "sha": "ce49fec39ab49746af9ae5f759e17e564d2e0f08",
+      "size": 1205
+    },
+    {
+      "path": "libero/libero/assets/scenes/coffee_table_seats/collision/coffee_table_seats_ch.stl",
+      "type": "blob",
+      "sha": "b8dbf2f917a561f4c579faa7c2cccc334b5f73fb",
+      "size": 103284
+    },
+    {
+      "path": "libero/libero/assets/scenes/coffee_table_seats/visual/coffee_table_seats_vis.msh",
+      "type": "blob",
+      "sha": "87ea6a83b628cc666575912d5ab5d9b9d46a279d",
+      "size": 2073616
+    },
+    {
+      "path": "libero/libero/assets/scenes/desk/desk.mtl",
+      "type": "blob",
+      "sha": "03b24252a3584ff238013d64f2c3d692390c25a2",
+      "size": 657
+    },
+    {
+      "path": "libero/libero/assets/scenes/desk/desk.obj",
+      "type": "blob",
+      "sha": "d8ec9217d234051506bdef07816b03e4b9556149",
+      "size": 380512
+    },
+    {
+      "path": "libero/libero/assets/scenes/desk/desk.xml",
+      "type": "blob",
+      "sha": "f197d078b7836e381fa8b687ec21fca95aafac78",
+      "size": 2453
+    },
+    {
+      "path": "libero/libero/assets/scenes/desk/desk_col.obj",
+      "type": "blob",
+      "sha": "52dcd9625b6173d0dd0f28d4b5654be4fdf3d799",
+      "size": 6524
+    },
+    {
+      "path": "libero/libero/assets/scenes/desk/desk_texture.png",
+      "type": "blob",
+      "sha": "1a8043ac39a61e5470a171cd4cc30ca62617af43",
+      "size": 489350
+    },
+    {
+      "path": "libero/libero/assets/scenes/desk/visual/desk_vis.msh",
+      "type": "blob",
+      "sha": "ea12cc95c49731ae37ae40bdc4c34525093f5c60",
+      "size": 742624
+    },
+    {
+      "path": "libero/libero/assets/scenes/floor_lamp/collision/floor_lamp_ch.stl",
+      "type": "blob",
+      "sha": "dc81b0b41f8133e8bf7264db68a0fb78f2936dfc",
+      "size": 149584
+    },
+    {
+      "path": "libero/libero/assets/scenes/floor_lamp/floor_lamp.mtl",
+      "type": "blob",
+      "sha": "3a525c1434e9ff8d0ea6ccd9f4dbf987b62ce1c3",
+      "size": 2447
+    },
+    {
+      "path": "libero/libero/assets/scenes/floor_lamp/floor_lamp.obj",
+      "type": "blob",
+      "sha": "24e5894dc48fd27a09582847122a558c91cc0d00",
+      "size": 5687626
+    },
+    {
+      "path": "libero/libero/assets/scenes/floor_lamp/floor_lamp.xml",
+      "type": "blob",
+      "sha": "255e97f34a6b230593c9485343ae138fe4a7976e",
+      "size": 1088
+    },
+    {
+      "path": "libero/libero/assets/scenes/floor_lamp/lamp_texture.png",
+      "type": "blob",
+      "sha": "317f17d3bfca984ac94ae029069be065308f9faf",
+      "size": 24160
+    },
+    {
+      "path": "libero/libero/assets/scenes/floor_lamp/visual/floor_lamp_vis.msh",
+      "type": "blob",
+      "sha": "ce1810d2f7d9c2666929553420715798a1fba2f0",
+      "size": 7983160
+    },
+    {
+      "path": "libero/libero/assets/scenes/fridge/collision/fridge_ch.stl",
+      "type": "blob",
+      "sha": "7d61fc964e2cacc69c28cbbc1cbe673ad47b9b41",
+      "size": 43284
+    },
+    {
+      "path": "libero/libero/assets/scenes/fridge/fridge.mtl",
+      "type": "blob",
+      "sha": "2926b5c68853c0722df159a355039e1b3d889be5",
+      "size": 265
+    },
+    {
+      "path": "libero/libero/assets/scenes/fridge/fridge.obj",
+      "type": "blob",
+      "sha": "2fdb991eb1c1b10293db960e65fe4b16ddc64127",
+      "size": 878298
+    },
+    {
+      "path": "libero/libero/assets/scenes/fridge/fridge.xml",
+      "type": "blob",
+      "sha": "ec80d6280eb9361b8533550cb099cd370b8425ea",
+      "size": 1057
+    },
+    {
+      "path": "libero/libero/assets/scenes/fridge/kitchen_fridge_background.png",
+      "type": "blob",
+      "sha": "6fa72edd0fb9361662d37f6d17c51c5c602f8d12",
+      "size": 26145
+    },
+    {
+      "path": "libero/libero/assets/scenes/fridge/metal.png",
+      "type": "blob",
+      "sha": "3624f17479ea4fa6e9fbe1678a2b8455d4a8afa2",
+      "size": 196878
+    },
+    {
+      "path": "libero/libero/assets/scenes/fridge/steel-scratched.png",
+      "type": "blob",
+      "sha": "b32060b8b05234d4c4cb81f8985e4640db41843c",
+      "size": 391216
+    },
+    {
+      "path": "libero/libero/assets/scenes/fridge/visual/fridge_vis.msh",
+      "type": "blob",
+      "sha": "ecf0e47111216ed9a92b69ff6eaf6943e92b127a",
+      "size": 1395808
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background/collision/kitchen_background_ch.stl",
+      "type": "blob",
+      "sha": "41f21089b79fb704c6abdb0566f5172fb7a50732",
+      "size": 5284
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background/kitchen_background.mtl",
+      "type": "blob",
+      "sha": "fdd907d2ed2ef763a0b35219c7436c6e9dd6b833",
+      "size": 2509
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background/kitchen_background.obj",
+      "type": "blob",
+      "sha": "d281a3daea9c27e195b2c71b7f613848a51fc5d2",
+      "size": 4942104
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background/kitchen_background.png",
+      "type": "blob",
+      "sha": "a1633a228c08168d302867565e492375e4f31a20",
+      "size": 172490
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background/kitchen_background.xml",
+      "type": "blob",
+      "sha": "76e3aa06b734bf8dae91e002deeaa9c7744bffb9",
+      "size": 1194
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background/visual/kitchen_background_vis.msh",
+      "type": "blob",
+      "sha": "7c684365cb40e736ac58099812879baf7f67aec9",
+      "size": 7534528
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_hot_pot/collision/kitchen_background_hot_pot_ch.stl",
+      "type": "blob",
+      "sha": "3a25097efbbd712282cdf3e10525cb53047bb82a",
+      "size": 52284
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_hot_pot/kitchen_background_hot_pot.mtl",
+      "type": "blob",
+      "sha": "f6e305e900c9c4eff22820e0c855ce6f3e9d332d",
+      "size": 376
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_hot_pot/kitchen_background_hot_pot.obj",
+      "type": "blob",
+      "sha": "78b14c67282b0fb47afac614f02ae5f4600cf75a",
+      "size": 536306
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_hot_pot/kitchen_background_hot_pot.xml",
+      "type": "blob",
+      "sha": "3f24d154c8fdc25e6f471081b4d1b796007e1e59",
+      "size": 1278
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_hot_pot/visual/kitchen_background_hot_pot_vis.msh",
+      "type": "blob",
+      "sha": "4a403b84784af330577269ffcbdd51ca4de939ab",
+      "size": 845440
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_pot/collision/kitchen_background_pot_ch.stl",
+      "type": "blob",
+      "sha": "c1251cd5d968901d0477117e6a689d9fd6b5a05a",
+      "size": 183784
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_pot/kitchen_background_pot.mtl",
+      "type": "blob",
+      "sha": "8a6d981986f12e404e51d218887f6e88c2c09278",
+      "size": 1197
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_pot/kitchen_background_pot.obj",
+      "type": "blob",
+      "sha": "db309cbcf570a1a2ba70dfc5f5ca92de6c928b46",
+      "size": 3828839
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_pot/kitchen_background_pot.png",
+      "type": "blob",
+      "sha": "c4fc89ec910afcb6c78142df5254844fc39a63c6",
+      "size": 19103
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_pot/kitchen_background_pot.xml",
+      "type": "blob",
+      "sha": "65646e467269a2f4c86ec64c2ced3593464d983e",
+      "size": 1242
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_pot/visual/kitchen_background_pot_vis.msh",
+      "type": "blob",
+      "sha": "19ba167aec6bfbbcf2651c9fdca1a2e7cbde0847",
+      "size": 4344316
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_stove/collision/kitchen_background_stove_ch.stl",
+      "type": "blob",
+      "sha": "9e5ca16cff0db69b20301621579396c8399d5be2",
+      "size": 17584
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_stove/kitchen_background_stove.mtl",
+      "type": "blob",
+      "sha": "7ac8452c30ac8d83ece972be1b122e49f42c6aca",
+      "size": 861
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_stove/kitchen_background_stove.obj",
+      "type": "blob",
+      "sha": "b6a4c4ef5a651d2f481623d8fe178a21f52bd62c",
+      "size": 5189498
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_stove/kitchen_background_stove.png",
+      "type": "blob",
+      "sha": "3bb14173c77e6c34b3f831176a49b3f9cafedd00",
+      "size": 38611
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_stove/kitchen_background_stove.xml",
+      "type": "blob",
+      "sha": "3969a362a7ddcf123da94fd5a71bff50d2bbb4ba",
+      "size": 1260
+    },
+    {
+      "path": "libero/libero/assets/scenes/kitchen_background_stove/visual/kitchen_background_stove_vis.msh",
+      "type": "blob",
+      "sha": "2e46da8c774c0ccb1e337f60d5ad38cc4d054ea6",
+      "size": 6212608
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_coffee_table_base_style.xml",
+      "type": "blob",
+      "sha": "ce8e0d8af33d44fcb0c852df1adede7f6ed1208f",
+      "size": 5888
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_coffee_table_blue_style.xml",
+      "type": "blob",
+      "sha": "e2061c87feaab8676f6d2eb0c3c01c863df2a424",
+      "size": 4855
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_coffee_table_warm_style.xml",
+      "type": "blob",
+      "sha": "f417be70dfc09d170f996083fc119db2932936f4",
+      "size": 5410
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_floor_base_style.xml",
+      "type": "blob",
+      "sha": "77d2b3d8f8784b6d1c73de74c19f8fceeb3e5010",
+      "size": 4216
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_floor_blue_style.xml",
+      "type": "blob",
+      "sha": "43c6de79babf65eb37eea27037792df00f641ea1",
+      "size": 3890
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_floor_coffee_style.xml",
+      "type": "blob",
+      "sha": "c51d3aafb5a3f414a9aac78341f1fe377d69dee1",
+      "size": 4122
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_floor_warm_style.xml",
+      "type": "blob",
+      "sha": "7ba0c0aab6658e4e1d6238c7e3c845b88367857d",
+      "size": 3910
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "type": "blob",
+      "sha": "2906c2935d0f74a7d243a5c10a53bffb2e849341",
+      "size": 7214
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "type": "blob",
+      "sha": "76ad901e30ee01cfe1d962b8838f633afa68ff75",
+      "size": 6745
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_study_base_style.xml",
+      "type": "blob",
+      "sha": "ed7d598c8925ac11b7a71ef754bfaa94c29cc3cd",
+      "size": 9420
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "type": "blob",
+      "sha": "7aaf3b8b910d012fd1f7220139b4f9bc6ef0ae4b",
+      "size": 4857
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_tabletop_blue_style.xml",
+      "type": "blob",
+      "sha": "663bf66b090adfb58f55b69a76f29da267905388",
+      "size": 4924
+    },
+    {
+      "path": "libero/libero/assets/scenes/libero_tabletop_warm_style.xml",
+      "type": "blob",
+      "sha": "c6525587540e6976ef53c61617757b50d78fc984",
+      "size": 4655
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room/collision/living_room_ch.stl",
+      "type": "blob",
+      "sha": "6f028539b5dd7c4775d6a9f4fedfaaaca1fe2b3d",
+      "size": 29784
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room/living_room.mtl",
+      "type": "blob",
+      "sha": "9aacb5cad197eba967d1985c35fd2083c2c9cf99",
+      "size": 1557
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room/living_room.obj",
+      "type": "blob",
+      "sha": "6c28ca37563cda57cba906c45b9b0f3b55706d2e",
+      "size": 4207621
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room/living_room.xml",
+      "type": "blob",
+      "sha": "9be2899091f5d7ccf2f149ce011e1220f6ceb051",
+      "size": 1108
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room/living_room_wall_unit.png",
+      "type": "blob",
+      "sha": "736c1cad82f16a86b9c501eebb3c11e4fa3d1ed9",
+      "size": 65012
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room/visual/living_room_vis.msh",
+      "type": "blob",
+      "sha": "f096ef4960166a5894f62ed498b3a8afc0647112",
+      "size": 6514576
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room_table/collision/living_room_table_ch.stl",
+      "type": "blob",
+      "sha": "2f05c55f4868c3d8b1cce033f7b7099448ba8888",
+      "size": 232084
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room_table/living_room_table.mtl",
+      "type": "blob",
+      "sha": "5061e4edea0745f88e13e5b063022b2d229daa29",
+      "size": 312
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room_table/living_room_table.obj",
+      "type": "blob",
+      "sha": "bb71e32031f04fd33e987557abbaa1308500a76b",
+      "size": 1079843
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room_table/living_room_table.xml",
+      "type": "blob",
+      "sha": "f9ce4654248ffdc12345ad4e475b62d7a554422c",
+      "size": 2331
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room_table/living_room_table_col.obj",
+      "type": "blob",
+      "sha": "dd1c6addf1c217289b0171ae85ebe966cdb75c98",
+      "size": 5609
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room_table/living_room_table_texture.png",
+      "type": "blob",
+      "sha": "aab214c33d924e8d8eb5e4ad19a3f3b4423356d7",
+      "size": 1331834
+    },
+    {
+      "path": "libero/libero/assets/scenes/living_room_table/visual/living_room_table_vis.msh",
+      "type": "blob",
+      "sha": "5bf265c7cc7c408ee377c44bff8ac05721c5604c",
+      "size": 1699504
+    },
+    {
+      "path": "libero/libero/assets/scenes/office_book_shelf/ceramic.png",
+      "type": "blob",
+      "sha": "cbfbd3543e08d1d0a4d66746a58b04d1ecc9066c",
+      "size": 1442030
+    },
+    {
+      "path": "libero/libero/assets/scenes/office_book_shelf/collision/office_book_shelf_ch.stl",
+      "type": "blob",
+      "sha": "b526e87364574c1ff408eacadb6643fa7b1ba4b9",
+      "size": 1084
+    },
+    {
+      "path": "libero/libero/assets/scenes/office_book_shelf/office_book_shelf.mtl",
+      "type": "blob",
+      "sha": "39c762b703ed703876258387b5be5e2954f32d21",
+      "size": 263
+    },
+    {
+      "path": "libero/libero/assets/scenes/office_book_shelf/office_book_shelf.obj",
+      "type": "blob",
+      "sha": "974c62840a5920895e5ad5bf48948b2e010367c0",
+      "size": 20800
+    },
+    {
+      "path": "libero/libero/assets/scenes/office_book_shelf/office_book_shelf.xml",
+      "type": "blob",
+      "sha": "e30526d0c089dd1d6b0310bc345cc7537944dcf2",
+      "size": 1160
+    },
+    {
+      "path": "libero/libero/assets/scenes/office_book_shelf/visual/office_book_shelf_vis.msh",
+      "type": "blob",
+      "sha": "54f6fc1af56ee2fc31fdf9f48a873c55d56cae8e",
+      "size": 45160
+    },
+    {
+      "path": "libero/libero/assets/scenes/plant/collision/plant_ch.stl",
+      "type": "blob",
+      "sha": "460157590ad0161db5bf4b1a69555f037624d2c9",
+      "size": 11584
+    },
+    {
+      "path": "libero/libero/assets/scenes/plant/plant.mtl",
+      "type": "blob",
+      "sha": "63ba9f699457c837b40edd0c46c478c68c822954",
+      "size": 240
+    },
+    {
+      "path": "libero/libero/assets/scenes/plant/plant.obj",
+      "type": "blob",
+      "sha": "d708c9d383a3f445ff97c5d1e46fd607713ad4ea",
+      "size": 574967
+    },
+    {
+      "path": "libero/libero/assets/scenes/plant/plant.xml",
+      "type": "blob",
+      "sha": "7f6294cb0fc39de61985e1c8c4117d1e47f453c1",
+      "size": 1034
+    },
+    {
+      "path": "libero/libero/assets/scenes/plant/plant_texture.png",
+      "type": "blob",
+      "sha": "22133a420a98c5d069c6f3aba7df20f112f17474",
+      "size": 1583401
+    },
+    {
+      "path": "libero/libero/assets/scenes/plant/visual/plant_vis.msh",
+      "type": "blob",
+      "sha": "aafbc711a0ca8253b0001c3d811ea4573e19b4b5",
+      "size": 732472
+    },
+    {
+      "path": "libero/libero/assets/scenes/short_coffee_table/Marble062_COL_4K.png",
+      "type": "blob",
+      "sha": "a1bbe5bf2331d70ca046cde09c52210e23fb7d00",
+      "size": 9625750
+    },
+    {
+      "path": "libero/libero/assets/scenes/short_coffee_table/collision/short_coffee_table_ch.stl",
+      "type": "blob",
+      "sha": "8dcd441f1d9b24c311f9411e956d818c9229d3ba",
+      "size": 15084
+    },
+    {
+      "path": "libero/libero/assets/scenes/short_coffee_table/short_coffee_table.mtl",
+      "type": "blob",
+      "sha": "aac578ee904a4cbc0ce85cd7227c6b70b6e05d99",
+      "size": 285
+    },
+    {
+      "path": "libero/libero/assets/scenes/short_coffee_table/short_coffee_table.obj",
+      "type": "blob",
+      "sha": "3bcff59da77e7ca041a2f4b9764bf599290d092d",
+      "size": 58190
+    },
+    {
+      "path": "libero/libero/assets/scenes/short_coffee_table/short_coffee_table.xml",
+      "type": "blob",
+      "sha": "6d901eaed33690456c4328987e1601913edea9d6",
+      "size": 1180
+    },
+    {
+      "path": "libero/libero/assets/scenes/short_coffee_table/visual/short_coffee_table_vis.msh",
+      "type": "blob",
+      "sha": "f6ba2703e12ed852939837ce484fc216d10ba106",
+      "size": 73888
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_background/collision/study_background_ch.stl",
+      "type": "blob",
+      "sha": "b900d0d9f397b6567f4084993e26117bfc6ce382",
+      "size": 5584
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_background/study_background.mtl",
+      "type": "blob",
+      "sha": "7d8f046f25b6d66e80c2b965b67e4e6df8ab1f4e",
+      "size": 242
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_background/study_background.obj",
+      "type": "blob",
+      "sha": "79495e958f309b8566609d75da5b87f327e13578",
+      "size": 602332
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_background/study_background.png",
+      "type": "blob",
+      "sha": "754612ab73b475f1eb6efa4457cb9f8f48bde687",
+      "size": 1184577
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_background/study_background.xml",
+      "type": "blob",
+      "sha": "c0156a0fb469de8eca24c72545e72ed66fb5895c",
+      "size": 1158
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_background/visual/study_background_vis.msh",
+      "type": "blob",
+      "sha": "60e20a6e16d76cf68ab756e695d4c9ac8d552c60",
+      "size": 777616
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_wall_painting/collision/study_wall_painting_ch.stl",
+      "type": "blob",
+      "sha": "4dd0368c2091e1ebb7f8fb64a18e41aed6cd98b2",
+      "size": 1984
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_wall_painting/study_wall_painting.mtl",
+      "type": "blob",
+      "sha": "7fe700a636ba7978409e18260c4202e1cd212467",
+      "size": 272
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_wall_painting/study_wall_painting.obj",
+      "type": "blob",
+      "sha": "d6bf29195d3e5d519a8d831cd43c7716560551d4",
+      "size": 47958
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_wall_painting/study_wall_painting.png",
+      "type": "blob",
+      "sha": "07f774f986640e8a8fefa2cfabfdc2786571ee02",
+      "size": 432815
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_wall_painting/study_wall_painting.xml",
+      "type": "blob",
+      "sha": "76e72ab1ee74f427864402a63f1f9a191b3b7c7b",
+      "size": 1194
+    },
+    {
+      "path": "libero/libero/assets/scenes/study_wall_painting/visual/study_wall_painting_vis.msh",
+      "type": "blob",
+      "sha": "280e336a61f5c4d4a438a19832a79d46832fe5f6",
+      "size": 98080
+    },
+    {
+      "path": "libero/libero/assets/scenes/wall_decoration/visual/wall_decoration_vis.msh",
+      "type": "blob",
+      "sha": "4f4fcdc55997a371eb2e44aea1687f7d29431768",
+      "size": 1312
+    },
+    {
+      "path": "libero/libero/assets/scenes/wall_decoration/wall_decoration.mtl",
+      "type": "blob",
+      "sha": "4b1ac92539293c8db1fdc2086e61ee5b62735fd5",
+      "size": 254
+    },
+    {
+      "path": "libero/libero/assets/scenes/wall_decoration/wall_decoration.obj",
+      "type": "blob",
+      "sha": "69b43a86137f9a817318c063f424aa0af88970d1",
+      "size": 1117
+    },
+    {
+      "path": "libero/libero/assets/scenes/wall_decoration/wall_decoration_texture.jpg",
+      "type": "blob",
+      "sha": "47361cd05e7697e92766efd2e32206c531eade48",
+      "size": 1924813
+    },
+    {
+      "path": "libero/libero/assets/scenes/wall_decoration/wall_decoration_texture.png",
+      "type": "blob",
+      "sha": "4c0fea35546af14253504e64b12471cbb3a5fbbc",
+      "size": 4492846
+    },
+    {
+      "path": "libero/libero/assets/serving_region.xml",
+      "type": "blob",
+      "sha": "0adaca1fc7bc81f2f90a018f17eb34c363bbfbdb",
+      "size": 616
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/alphabet_soup/alphabet_soup.xml",
+      "type": "blob",
+      "sha": "593a673e90eb2f8ad803da0638d86f9cda8dea81",
+      "size": 5812
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/alphabet_soup/alphabet_soup_col.obj",
+      "type": "blob",
+      "sha": "f71bbcc0c18379af550456b8668da8d01f31b289",
+      "size": 20622
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/alphabet_soup/texture_map.png",
+      "type": "blob",
+      "sha": "424322c32a7f8faf4a8f70f0ee38f1d546585643",
+      "size": 1138366
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/alphabet_soup/textured.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/alphabet_soup/textured.obj",
+      "type": "blob",
+      "sha": "c5a2cc4ceb72fc1fc210d8c33af5e80576c8cff3",
+      "size": 2360661
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/alphabet_soup/visual/textured_vis.msh",
+      "type": "blob",
+      "sha": "03c7f725ee20265f58555da88c1d5b0be26340e2",
+      "size": 1496788
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/bbq_sauce/bbq_sauce.mtl",
+      "type": "blob",
+      "sha": "0cd3e2ea3a02028319adb1ed86c73cdfc7d3a797",
+      "size": 259
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/bbq_sauce/bbq_sauce.obj",
+      "type": "blob",
+      "sha": "5299d871cfbf66ea5747e877639eb5c6d56cac1e",
+      "size": 1750112
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/bbq_sauce/bbq_sauce.xml",
+      "type": "blob",
+      "sha": "c6ae2264626ba8040b9d97bf7f5b883d6455d2ff",
+      "size": 1680
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/bbq_sauce/hope_bbq_coll.obj",
+      "type": "blob",
+      "sha": "d3f2bdcf35e316a4e38bfe5a52a0ffdbbae0b1a5",
+      "size": 9280
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/bbq_sauce/texture_map.png",
+      "type": "blob",
+      "sha": "064ed34f58026afc2ee41db5d1e9248c37d973ca",
+      "size": 2089204
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/bbq_sauce/visual/bbq_sauce_vis.msh",
+      "type": "blob",
+      "sha": "4443a10be77667e33a5126235b1c2ab733bbc886",
+      "size": 1737736
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/butter/butter.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/butter/butter.obj",
+      "type": "blob",
+      "sha": "8369feb7476327a7712b5a4e58b35cf78ec1749f",
+      "size": 2446598
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/butter/butter.xml",
+      "type": "blob",
+      "sha": "9f76e04a0c2edc56e9007337cb9cdb037052adb0",
+      "size": 1053
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/butter/hope_butter_coll.obj",
+      "type": "blob",
+      "sha": "8f3ca875964e652b01b2874c75efcae4a782432b",
+      "size": 956
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/butter/texture_map.png",
+      "type": "blob",
+      "sha": "57ef8521da5dae3d054ab6ac81d7ddbed2f1e630",
+      "size": 3158511
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/butter/visual/butter_vis.msh",
+      "type": "blob",
+      "sha": "964a2175fa6285922e6a7493433e8f0d506a11b9",
+      "size": 1554676
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/chocolate_pudding/chocolate_pudding.xml",
+      "type": "blob",
+      "sha": "98be28d190e139671214a1a8f0ea4a1ac50eb817",
+      "size": 1065
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/chocolate_pudding/chocolate_pudding_col.obj",
+      "type": "blob",
+      "sha": "241972b17f2c963211c777e9e67228179f32ce53",
+      "size": 984
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/chocolate_pudding/texture_map.png",
+      "type": "blob",
+      "sha": "84f6cfd2697a7c6af3ee362d7efa418189a74c76",
+      "size": 3334239
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/chocolate_pudding/textured.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/chocolate_pudding/textured.obj",
+      "type": "blob",
+      "sha": "b74e95dba576d3fe69558f3acc5bbb32a87ce23a",
+      "size": 3069329
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/chocolate_pudding/visual/textured_vis.msh",
+      "type": "blob",
+      "sha": "aa0b9d594720e9b77738c982e38ea66c49964dd3",
+      "size": 1949848
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/cookies/cookies.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/cookies/cookies.xml",
+      "type": "blob",
+      "sha": "7c16b7430f3a38572ba776a88fea3954cd5c4704",
+      "size": 1063
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/cookies/texture_map.png",
+      "type": "blob",
+      "sha": "7bc1de194dc4ae8335458efb4f5c0afb0044c7cc",
+      "size": 3248302
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/cookies/visual/cookies_vis.msh",
+      "type": "blob",
+      "sha": "04c478e20c45501b2308e48b1afe832bfd3e3458",
+      "size": 1928248
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/cream_cheese/cream_cheese.mtl",
+      "type": "blob",
+      "sha": "0cd3e2ea3a02028319adb1ed86c73cdfc7d3a797",
+      "size": 259
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/cream_cheese/cream_cheese.obj",
+      "type": "blob",
+      "sha": "4f89ca756f19490c60f222876b6c21be24575551",
+      "size": 1593380
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/cream_cheese/cream_cheese.xml",
+      "type": "blob",
+      "sha": "d3551a445c8dc59e19f8adb1705872a998507af9",
+      "size": 1550
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/cream_cheese/hope_cream_cheese_coll.obj",
+      "type": "blob",
+      "sha": "df11a65a6c2e3851b02955f47d92c8c9a0902117",
+      "size": 962
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/cream_cheese/texture_map.png",
+      "type": "blob",
+      "sha": "e485055ebf208db45251b5e9c5c425ffcb856425",
+      "size": 3071899
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/cream_cheese/visual/cream_cheese_vis.msh",
+      "type": "blob",
+      "sha": "1f72b8cab007bd05ff146d847876ac6915fc4a8f",
+      "size": 1753612
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/ketchup/ketchup.xml",
+      "type": "blob",
+      "sha": "c13384e80b8730b0b700c8db413b4b3b22df70fb",
+      "size": 3656
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/ketchup/ketchup_col.obj",
+      "type": "blob",
+      "sha": "3d15e149aa76d24add9535c07e3c973c5992a120",
+      "size": 11493
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/ketchup/texture_map.png",
+      "type": "blob",
+      "sha": "be328e31e18f63893fbfaac35758394b12516a00",
+      "size": 1898296
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/ketchup/textured.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/ketchup/textured.obj",
+      "type": "blob",
+      "sha": "318e805f79f9da0dd6165c820a1bf90eef8752f1",
+      "size": 2628402
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/ketchup/visual/textured_vis.msh",
+      "type": "blob",
+      "sha": "f370879d03d9f0f8ad1439ea96fe0771f11c749b",
+      "size": 1677796
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/macaroni_and_cheese.xml",
+      "type": "blob",
+      "sha": "cc8762a0275dbe9226bf069e9dc56751fed55a8f",
+      "size": 1070
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/macaroni_and_cheese_col.obj",
+      "type": "blob",
+      "sha": "0deb0e619182f017bfde2b5ee9c0d21b8696f951",
+      "size": 991
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/texture_map.png",
+      "type": "blob",
+      "sha": "6d325b3c3e1c858e3f8ab1b2f9673b75cf202ab5",
+      "size": 3069741
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/textured.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/textured.obj",
+      "type": "blob",
+      "sha": "7b72a119249be249a5c1984b9500ede0b079ef4a",
+      "size": 3433961
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/visual/textured_vis.msh",
+      "type": "blob",
+      "sha": "4e325f8ed8868ffb699504b7b3cbd3215a3ab2d8",
+      "size": 2179240
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/milk/collision/textured_ch.stl",
+      "type": "blob",
+      "sha": "66e624dc65bd5b57b1f60d8df0973804245bc51d",
+      "size": 64684
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/milk/milk.xml",
+      "type": "blob",
+      "sha": "ce0c0b57d5706cf3332ef30b9fb9805bbd679a9f",
+      "size": 1778
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/milk/milk_col.obj",
+      "type": "blob",
+      "sha": "8ec2a35fef2e92ffa4c6e5a3e6d7718770334c2e",
+      "size": 3791
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/milk/texture_map.png",
+      "type": "blob",
+      "sha": "1d2601a53a9654c620679c36f0d8304cd95411bd",
+      "size": 3384036
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/milk/textured.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/milk/textured.obj",
+      "type": "blob",
+      "sha": "4b7c8bfb0b243b9ef27a68904dd20a2ae100f423",
+      "size": 2485070
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/milk/visual/textured_vis.msh",
+      "type": "blob",
+      "sha": "e96064c5e5b1500a2b2593e17bee0dd0fd63bbd8",
+      "size": 1578328
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/new_salad_dressing/new_salad_dressing.xml",
+      "type": "blob",
+      "sha": "313c856ee7109a3aa94f80bafc0fc5d8512ca6f7",
+      "size": 4441
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/new_salad_dressing/salad_dressing_col.obj",
+      "type": "blob",
+      "sha": "75f8da68387d1f457d7b89c8b2d39c6965a8dcdc",
+      "size": 14516
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/new_salad_dressing/texture_map.png",
+      "type": "blob",
+      "sha": "bd145462269f4e95b6f6af3be50972b501e98578",
+      "size": 2721594
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/new_salad_dressing/textured.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/new_salad_dressing/textured.obj",
+      "type": "blob",
+      "sha": "cacd80147a08e47bdad3c0d2757e28b8be3787fa",
+      "size": 3329104
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/new_salad_dressing/visual/textured_vis.msh",
+      "type": "blob",
+      "sha": "7be652ab581a9861969bde133e93edc3a7600f71",
+      "size": 2117896
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/orange_juice/collision/textured_ch.stl",
+      "type": "blob",
+      "sha": "66e624dc65bd5b57b1f60d8df0973804245bc51d",
+      "size": 64684
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/orange_juice/orange_juice.xml",
+      "type": "blob",
+      "sha": "04f99926f1e303fd851a52edf561d5129a08114e",
+      "size": 1786
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/orange_juice/orange_juice_col.obj",
+      "type": "blob",
+      "sha": "114ffa9053435694d8f420847f0d70e3d2c15a57",
+      "size": 3801
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/orange_juice/texture_map.png",
+      "type": "blob",
+      "sha": "a8115c4fd372c4f917cb1de73ecfd50e96a2d77c",
+      "size": 3637784
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/orange_juice/textured.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/orange_juice/textured.obj",
+      "type": "blob",
+      "sha": "52ceb873ff899f9d508e94a35f9b789b1713474d",
+      "size": 3398580
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/orange_juice/visual/textured_vis.msh",
+      "type": "blob",
+      "sha": "9384b09205b33481f53c1ab4a044f3d1b26e43a9",
+      "size": 2152672
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/popcorn/popcorn.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/popcorn/popcorn.obj",
+      "type": "blob",
+      "sha": "3b66a8df3840a3f743cb54889a7bab8b61c44bbb",
+      "size": 3055007
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/popcorn/popcorn.xml",
+      "type": "blob",
+      "sha": "913c9a6676bec52926447e5114a47748329f23e7",
+      "size": 1077
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/popcorn/popcorn_coll.obj",
+      "type": "blob",
+      "sha": "1563cd2f26293dd1c4bbc805998e5af59f6a1f9d",
+      "size": 965
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/popcorn/texture_map.png",
+      "type": "blob",
+      "sha": "3f2e0892392804dc0cf8306c05aeff207bf2ad9f",
+      "size": 3231298
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/popcorn/visual/popcorn_vis.msh",
+      "type": "blob",
+      "sha": "59113387adf946ae4d7e925ead63539750b46176",
+      "size": 1942072
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/salad_dressing/salad_dressing.xml",
+      "type": "blob",
+      "sha": "3ffc9e25782d4e6898951e0801b509a05bc48563",
+      "size": 4379
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/salad_dressing/salad_dressing_col.obj",
+      "type": "blob",
+      "sha": "75f8da68387d1f457d7b89c8b2d39c6965a8dcdc",
+      "size": 14516
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/salad_dressing/texture_map.png",
+      "type": "blob",
+      "sha": "bd145462269f4e95b6f6af3be50972b501e98578",
+      "size": 2721594
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/salad_dressing/textured.mtl",
+      "type": "blob",
+      "sha": "2eceea945c97d9c7280736d82ba39e0e8795afc0",
+      "size": 48
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/salad_dressing/textured.obj",
+      "type": "blob",
+      "sha": "cacd80147a08e47bdad3c0d2757e28b8be3787fa",
+      "size": 3329104
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/salad_dressing/visual/textured_vis.msh",
+      "type": "blob",
+      "sha": "7be652ab581a9861969bde133e93edc3a7600f71",
+      "size": 2117896
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/tomato_sauce/texture_map.png",
+      "type": "blob",
+      "sha": "72a9f0d115a92d6b5276dc847f3cc8abc2ba5901",
+      "size": 2451651
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/tomato_sauce/textured.mtl",
+      "type": "blob",
+      "sha": "a52277e71a2397d472cf92ab69db6d9e7cf189cf",
+      "size": 50
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/tomato_sauce/textured.obj",
+      "type": "blob",
+      "sha": "b74ffc2569f6121ac9eead602e361733b35352b8",
+      "size": 4935386
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/tomato_sauce/tomato_sauce.xml",
+      "type": "blob",
+      "sha": "99269ce28d8a19f21067122ecdecdab6d6add2ad",
+      "size": 6520
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/tomato_sauce/tomato_sauce_col.obj",
+      "type": "blob",
+      "sha": "daeb6194b4b1d363abb21dbc544228f0b0b4dbde",
+      "size": 23679
+    },
+    {
+      "path": "libero/libero/assets/stable_hope_objects/tomato_sauce/visual/textured_vis.msh",
+      "type": "blob",
+      "sha": "ad56ec1d3132212f389f17a5a9c80d95f403b89f",
+      "size": 3087520
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/akita_black_bowl.mtl",
+      "type": "blob",
+      "sha": "b66fa78b69d06d16e2d27c6a76b72680cd7262e3",
+      "size": 244
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/akita_black_bowl.obj",
+      "type": "blob",
+      "sha": "8af9a0720117cbfd791c718862207dcb4485957d",
+      "size": 4232879
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/akita_black_bowl.xml",
+      "type": "blob",
+      "sha": "43d6ae58c8b9b0c8e74bca041043e1901a8e892c",
+      "size": 10343
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/akita_black_bowl_col.obj",
+      "type": "blob",
+      "sha": "1eb2764398bc4197da1d1ac675f823a4075611b7",
+      "size": 40089
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/texture.png",
+      "type": "blob",
+      "sha": "480c0fc69019bc601abdf5fa66f0c171fe4e498b",
+      "size": 12751242
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/visual/akita_black_bowl_vis.msh",
+      "type": "blob",
+      "sha": "4068575d0038c63ebd19b59ad415fd2a2809d436",
+      "size": 4592392
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basin_faucet_base/basin_faucet_base.mtl",
+      "type": "blob",
+      "sha": "9813ccd2b1c415c1fe8037b26751fe1392302325",
+      "size": 455
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basin_faucet_base/basin_faucet_base.obj",
+      "type": "blob",
+      "sha": "a427f87ee90a2300d371d274f61bf7872358ee6e",
+      "size": 84367
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basin_faucet_base/basin_faucet_base.xml",
+      "type": "blob",
+      "sha": "fb9b2c3815b55f26b6b66fe637d368f9c211728c",
+      "size": 1678
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basin_faucet_base/basin_faucet_base_col.obj",
+      "type": "blob",
+      "sha": "eb1fbec254e9e11be0f45071cf1d4968e5b14f05",
+      "size": 2867
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basin_faucet_base/visual/basin_faucet_base_vis.msh",
+      "type": "blob",
+      "sha": "0260de8c23fc501240b3b148a7f7704c11558db4",
+      "size": 108664
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basin_faucet_movable/basin_faucet_movable.mtl",
+      "type": "blob",
+      "sha": "c3196bf5d95ce14b880444ca1a456ed73c9d248c",
+      "size": 259
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basin_faucet_movable/basin_faucet_movable.obj",
+      "type": "blob",
+      "sha": "e4af52b1d21b358551d6453567d495868d6fb05e",
+      "size": 34282
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basin_faucet_movable/basin_faucet_movable.xml",
+      "type": "blob",
+      "sha": "85021f4d478458da039b974aecf99b0ae86e7b1e",
+      "size": 1468
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basin_faucet_movable/basin_faucet_movable_col.obj",
+      "type": "blob",
+      "sha": "43248169bd08e4b8c4c390dfc5ef16626332c05c",
+      "size": 1914
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basin_faucet_movable/visual/basin_faucet_movable_vis.msh",
+      "type": "blob",
+      "sha": "dd00d30cd6d4bfe19fa15dca34888efcc2f73463",
+      "size": 46672
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basket/basket.mtl",
+      "type": "blob",
+      "sha": "7537a952230c921de13df76731dd5ffe78f70e00",
+      "size": 235
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basket/basket.obj",
+      "type": "blob",
+      "sha": "b0b1a4e974a6c6853869fdfe7f23fe0b556ae8da",
+      "size": 7049522
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basket/basket.xml",
+      "type": "blob",
+      "sha": "b710dc317b332d3a1f9b9b048cac68c8df5a5ab8",
+      "size": 2167
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basket/basket_col.obj",
+      "type": "blob",
+      "sha": "44773831e78b6d30896c09e687c5315ff9f762bd",
+      "size": 4642
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basket/texture.png",
+      "type": "blob",
+      "sha": "a7b6d1f8a5dd393d603dd8db1283b529eef5141f",
+      "size": 11112400
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/basket/visual/basket_vis.msh",
+      "type": "blob",
+      "sha": "aa5ce1b4738b3121024e6d33356625c89705899e",
+      "size": 7170136
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/bowl.zip",
+      "type": "blob",
+      "sha": "1020915b69eb896c85214d9c1599ccff8907ce2b",
+      "size": 4614115
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.mtl",
+      "type": "blob",
+      "sha": "64955ec1edce008bc764b01878ece077799c8022",
+      "size": 266
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.obj",
+      "type": "blob",
+      "sha": "a75ffa16649e4cb6e086643b57373f804d4e82a1",
+      "size": 918767
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.xml",
+      "type": "blob",
+      "sha": "7cf7568cb5ae88b0aeba8b90ea1c95c9828a05c9",
+      "size": 6791
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan_col.obj",
+      "type": "blob",
+      "sha": "1fc75a209491464476868197716d88a93c765f56",
+      "size": 24673
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/texture.png",
+      "type": "blob",
+      "sha": "4d6bf490f74a5f9d3a154ba394a5416125f97feb",
+      "size": 752681
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/visual/chefmate_8_frypan_vis.msh",
+      "type": "blob",
+      "sha": "c3b610d7e93e034b66fd47f1c228399cf34f859f",
+      "size": 1006576
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.mtl",
+      "type": "blob",
+      "sha": "7bf478fe3f1fee5bfaa4f3998250af0f0b8eb25f",
+      "size": 279
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.obj",
+      "type": "blob",
+      "sha": "7f8535dee4f874a0461be853e347f8fbfd2e7b61",
+      "size": 1602426
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.xml",
+      "type": "blob",
+      "sha": "5960a507d3f7766c4cb2ac962eb4807503cec166",
+      "size": 6886
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin_col.obj",
+      "type": "blob",
+      "sha": "9cd72533245d8bd2e140606f0e171a60655e7a01",
+      "size": 24771
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/texture.png",
+      "type": "blob",
+      "sha": "86d34b14ca6a83b977672736f04465dfe42984e1",
+      "size": 311263
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/visual/glazed_rim_porcelain_ramekin_vis.msh",
+      "type": "blob",
+      "sha": "42789b32489849ad82635656c2d133bdfc489c34",
+      "size": 1757608
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/plate/model.mtl",
+      "type": "blob",
+      "sha": "6b8ec6d2159b72d8f090a4d79bd65e059ad17164",
+      "size": 410
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/plate/model.obj",
+      "type": "blob",
+      "sha": "97e8080b0720239af2245dfebf575fddd64fb30b",
+      "size": 297757
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/plate/plate.xml",
+      "type": "blob",
+      "sha": "004fadc5500c3d2bb76d44c3b894856e6882c031",
+      "size": 3158
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/plate/plate_col.obj",
+      "type": "blob",
+      "sha": "8b00f6a233cabf09ec6f970bce26489b56b45762",
+      "size": 9608
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/plate/texture.png",
+      "type": "blob",
+      "sha": "af4001e756abd872b0aacfbfb517ec7bac549bea",
+      "size": 8660937
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/plate/visual/model_vis.msh",
+      "type": "blob",
+      "sha": "9824239ad47a6119157e2cce318a0bb9d29d9d97",
+      "size": 374128
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/red_bowl/ceramic_bowl_col.obj",
+      "type": "blob",
+      "sha": "e4dda28b2f44ae7c2622da9a8e617c94e9ae7e56",
+      "size": 36010
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/red_bowl/model.mtl",
+      "type": "blob",
+      "sha": "6b8ec6d2159b72d8f090a4d79bd65e059ad17164",
+      "size": 410
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/red_bowl/model.obj",
+      "type": "blob",
+      "sha": "f4bbde9b038be290085a62d1b0ea057fb819596f",
+      "size": 1224919
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/red_bowl/red_bowl.xml",
+      "type": "blob",
+      "sha": "043e57ad27993d644f1a0066c90b299cd45fbaa5",
+      "size": 9294
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/red_bowl/texture.png",
+      "type": "blob",
+      "sha": "9c1896affdd6c8b0e03e6d6fa740db55eff403ac",
+      "size": 7982813
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/red_bowl/visual/model_vis.msh",
+      "type": "blob",
+      "sha": "778915b0721c9688dcb8d4c1397c557ad94756e3",
+      "size": 1515256
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/simple_rack/simple_rack.mtl",
+      "type": "blob",
+      "sha": "00ba6c28178ea4647a34dda7788c4d89bbe11a3c",
+      "size": 137
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/simple_rack/simple_rack.obj",
+      "type": "blob",
+      "sha": "e1b4475f33877b2ffa8b21b5f3f17d53add9f1c2",
+      "size": 111916
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/simple_rack/simple_rack.xml",
+      "type": "blob",
+      "sha": "d998f46aec3b442c2ede98798075cfa3f56cb8d7",
+      "size": 4287
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/simple_rack/simple_rack_col.obj",
+      "type": "blob",
+      "sha": "7f5165c4b067760d19cb10d6a5dfe920210e5c22",
+      "size": 14472
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/simple_rack/visual/simple_rack_vis.msh",
+      "type": "blob",
+      "sha": "ce5b5b24e1422f721b6a5a5247a4f65238224f66",
+      "size": 188800
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/white_bowl/ceramic_bowl_col.obj",
+      "type": "blob",
+      "sha": "e4dda28b2f44ae7c2622da9a8e617c94e9ae7e56",
+      "size": 36010
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/white_bowl/model.mtl",
+      "type": "blob",
+      "sha": "6b8ec6d2159b72d8f090a4d79bd65e059ad17164",
+      "size": 410
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/white_bowl/model.obj",
+      "type": "blob",
+      "sha": "f4bbde9b038be290085a62d1b0ea057fb819596f",
+      "size": 1224919
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/white_bowl/texture.png",
+      "type": "blob",
+      "sha": "9c1896affdd6c8b0e03e6d6fa740db55eff403ac",
+      "size": 7982813
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/white_bowl/visual/model_vis.msh",
+      "type": "blob",
+      "sha": "778915b0721c9688dcb8d4c1397c557ad94756e3",
+      "size": 1515256
+    },
+    {
+      "path": "libero/libero/assets/stable_scanned_objects/white_bowl/white_bowl.xml",
+      "type": "blob",
+      "sha": "cdf2cdd08a90209c0e42facc4164a486e41c77d9",
+      "size": 9307
+    },
+    {
+      "path": "libero/libero/assets/textures/brown_ceramic_tile.png",
+      "type": "blob",
+      "sha": "affff07f5294d048710c0ebf9d2944393f10a9d4",
+      "size": 1192761
+    },
+    {
+      "path": "libero/libero/assets/textures/canvas_sky_blue.png",
+      "type": "blob",
+      "sha": "15de2a26df1adcc733d185d7e5ab639bbd8792ab",
+      "size": 1748434
+    },
+    {
+      "path": "libero/libero/assets/textures/capriccio_sky.png",
+      "type": "blob",
+      "sha": "30774fa5ef9cc6461f2f24a2d6eaf9a315ff2086",
+      "size": 939041
+    },
+    {
+      "path": "libero/libero/assets/textures/ceramic.png",
+      "type": "blob",
+      "sha": "cbfbd3543e08d1d0a4d66746a58b04d1ecc9066c",
+      "size": 1442030
+    },
+    {
+      "path": "libero/libero/assets/textures/cream-plaster.png",
+      "type": "blob",
+      "sha": "b8e6c5b8e030b1a7e51556bb701589b5b331a599",
+      "size": 696397
+    },
+    {
+      "path": "libero/libero/assets/textures/dapper_gray_floor.png",
+      "type": "blob",
+      "sha": "2c29f1b0355845d1ac1b336a638d6846c8247a14",
+      "size": 176753
+    },
+    {
+      "path": "libero/libero/assets/textures/dark_blue_wall.png",
+      "type": "blob",
+      "sha": "5f5edea90e082a1d03d034455b7e5c54b5b9168e",
+      "size": 1216412
+    },
+    {
+      "path": "libero/libero/assets/textures/dark_floor_texture.png",
+      "type": "blob",
+      "sha": "5e00a14bd203ba2bcb9902852949ffb44d76fd36",
+      "size": 432717
+    },
+    {
+      "path": "libero/libero/assets/textures/dark_gray_plaster.png",
+      "type": "blob",
+      "sha": "1b83232d6776ed6040bc0c5217a57c87dbf0db26",
+      "size": 172397
+    },
+    {
+      "path": "libero/libero/assets/textures/dark_green_plaster_wall.png",
+      "type": "blob",
+      "sha": "9872187496ead4071fdf89bc3a1fbd29060e2677",
+      "size": 6873572
+    },
+    {
+      "path": "libero/libero/assets/textures/gray_ceramic_tile.png",
+      "type": "blob",
+      "sha": "b41354f6c5b7accf67ef145f5aef6118db5106e4",
+      "size": 435890
+    },
+    {
+      "path": "libero/libero/assets/textures/gray_floor.png",
+      "type": "blob",
+      "sha": "4532640dbf2899e2ac31c8f621e7299334d597bc",
+      "size": 1289546
+    },
+    {
+      "path": "libero/libero/assets/textures/gray_plaster.png",
+      "type": "blob",
+      "sha": "c78c51c8785509be521d470cfd07b8fdbd7d1a60",
+      "size": 700270
+    },
+    {
+      "path": "libero/libero/assets/textures/gray_wall.png",
+      "type": "blob",
+      "sha": "30306f4dd1318c61215c5e24b26ed5015ec6f957",
+      "size": 7088154
+    },
+    {
+      "path": "libero/libero/assets/textures/grigia_caldera_porcelain_floor.png",
+      "type": "blob",
+      "sha": "a981f0b7eeee19a2a181c703a91ec3ea00f94f00",
+      "size": 87431
+    },
+    {
+      "path": "libero/libero/assets/textures/kona_gotham.png",
+      "type": "blob",
+      "sha": "37f3eacbae5a9b806f779633372309d4565ffbc0",
+      "size": 17680
+    },
+    {
+      "path": "libero/libero/assets/textures/light-gray-floor-tile.png",
+      "type": "blob",
+      "sha": "eac0cea44a26bbfeeb0ef0d0f134dde5dd43d0c2",
+      "size": 73373
+    },
+    {
+      "path": "libero/libero/assets/textures/light-gray-plaster.png",
+      "type": "blob",
+      "sha": "a739cc1fb29441b73fae9053d413155e0f494f60",
+      "size": 516639
+    },
+    {
+      "path": "libero/libero/assets/textures/light_blue_wall.png",
+      "type": "blob",
+      "sha": "aad9b94e3a4d683af2f9964f7435ad84f2d9cc09",
+      "size": 180284
+    },
+    {
+      "path": "libero/libero/assets/textures/light_floor.png",
+      "type": "blob",
+      "sha": "dad18b73e3eba78dc61a2f6b3f02b7a042208d6f",
+      "size": 868219
+    },
+    {
+      "path": "libero/libero/assets/textures/light_gray_plaster.png",
+      "type": "blob",
+      "sha": "af44a0868cde61179772262bc2bdf20d714c6b9f",
+      "size": 1309377
+    },
+    {
+      "path": "libero/libero/assets/textures/light_grey_plaster.png",
+      "type": "blob",
+      "sha": "ca8d8e7852c3c0cd5b6eb8dcf7d003103b231991",
+      "size": 392158
+    },
+    {
+      "path": "libero/libero/assets/textures/marble_floor.png",
+      "type": "blob",
+      "sha": "9d01c3d2b389460d1b45b3b65a6757beaf7b2cca",
+      "size": 158880
+    },
+    {
+      "path": "libero/libero/assets/textures/martin_novak_wood_table.png",
+      "type": "blob",
+      "sha": "c6542b73300c6622a1021a8cc061a5133be5e0d6",
+      "size": 940180
+    },
+    {
+      "path": "libero/libero/assets/textures/meeka-beige-plaster.png",
+      "type": "blob",
+      "sha": "ca2912338142b74bf23a92af744926fa8cc68fd0",
+      "size": 657870
+    },
+    {
+      "path": "libero/libero/assets/textures/new_light_gray_plaster.png",
+      "type": "blob",
+      "sha": "5fbf9d087cd29c5d6fc62da3b66f61c90a9145c8",
+      "size": 1457824
+    },
+    {
+      "path": "libero/libero/assets/textures/rustic_floor.png",
+      "type": "blob",
+      "sha": "d823b6ed9240752182da333115ab2f3b203a29ef",
+      "size": 350989
+    },
+    {
+      "path": "libero/libero/assets/textures/seamless_wood_planks_floor.png",
+      "type": "blob",
+      "sha": "50f681133bc561212cb47855302abbf0d19ab517",
+      "size": 3174441
+    },
+    {
+      "path": "libero/libero/assets/textures/smooth_light_gray_plaster.png",
+      "type": "blob",
+      "sha": "a739cc1fb29441b73fae9053d413155e0f494f60",
+      "size": 516639
+    },
+    {
+      "path": "libero/libero/assets/textures/stucco_wall.png",
+      "type": "blob",
+      "sha": "5b2d13e76d6fb5d2e04aab40709e37d60a0c3e8e",
+      "size": 282099
+    },
+    {
+      "path": "libero/libero/assets/textures/table_light_wood.png",
+      "type": "blob",
+      "sha": "beb31f6b057b4ec0ecb5639f265a1c6ffde38ec1",
+      "size": 202250
+    },
+    {
+      "path": "libero/libero/assets/textures/tile_grigia_caldera_porcelain_floor.png",
+      "type": "blob",
+      "sha": "eac0cea44a26bbfeeb0ef0d0f134dde5dd43d0c2",
+      "size": 73373
+    },
+    {
+      "path": "libero/libero/assets/textures/white_marble_floor.png",
+      "type": "blob",
+      "sha": "a0492787178c645730e7a7f1f01adae537cb825a",
+      "size": 652993
+    },
+    {
+      "path": "libero/libero/assets/textures/white_wall.png",
+      "type": "blob",
+      "sha": "6de637f3b803c4e5e3ab367cc8884706b4ccfb13",
+      "size": 15793
+    },
+    {
+      "path": "libero/libero/assets/textures/yellow_linen_wall_texture.png",
+      "type": "blob",
+      "sha": "0b51ccc21ff9f31c34e285d61d8f3e4ab7d0fe0a",
+      "size": 607573
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/black_book/black_book.mtl",
+      "type": "blob",
+      "sha": "816b86737f9684bfba4785c83d5217a3b6d7aa13",
+      "size": 657
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/black_book/black_book.obj",
+      "type": "blob",
+      "sha": "34025c798161d9293fa521ad2781f8bcdda68764",
+      "size": 512689
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/black_book/black_book.xml",
+      "type": "blob",
+      "sha": "73481d4f87d7480cc75add0fe7cce147e5ea2921",
+      "size": 1086
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/black_book/black_book_col.obj",
+      "type": "blob",
+      "sha": "92a900bd57c61fb29f2ccf108046330c8d3ad439",
+      "size": 933
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/black_book/black_book_texture.png",
+      "type": "blob",
+      "sha": "0bfda0bbb5403a1927571069786a394444c58ce0",
+      "size": 186624
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/black_book/visual/black_book_vis.msh",
+      "type": "blob",
+      "sha": "0902de575bd80981db46b4e3955b244c5d2785ea",
+      "size": 773296
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/bowl_drainer/bowl_drainer.mtl",
+      "type": "blob",
+      "sha": "87011f1c22990517481bbe1e10375f44719b867e",
+      "size": 240
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/bowl_drainer/bowl_drainer.obj",
+      "type": "blob",
+      "sha": "afc215df955861acb11329a9676a4e4a3aeda80e",
+      "size": 1103826
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/bowl_drainer/bowl_drainer.xml",
+      "type": "blob",
+      "sha": "c2c1e40a5a469011d3a5cb42fb8dcecf41da1b48",
+      "size": 2844
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/bowl_drainer/bowl_drainer_col.obj",
+      "type": "blob",
+      "sha": "2fa78114d97b94ac803875d0b89f55dd560126f7",
+      "size": 5689
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/bowl_drainer/ceramic.png",
+      "type": "blob",
+      "sha": "cbfbd3543e08d1d0a4d66746a58b04d1ecc9066c",
+      "size": 1442030
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/bowl_drainer/visual/bowl_drainer_vis.msh",
+      "type": "blob",
+      "sha": "05884c736f6f298c20c31307d7dec40a4b532bc7",
+      "size": 1597984
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy.mtl",
+      "type": "blob",
+      "sha": "e2f22354cdaa99f176df5c88579aed9700a2cbdb",
+      "size": 245
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy.obj",
+      "type": "blob",
+      "sha": "21033b2a362702e9108a232731b519cc10b6e94d",
+      "size": 2413068
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy.xml",
+      "type": "blob",
+      "sha": "bb59530d8629878f8974efaed4abf79d31743ee3",
+      "size": 5572
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy_col.obj",
+      "type": "blob",
+      "sha": "3b67c24f86009477c92cc9e10bc82a09e3936b68",
+      "size": 16196
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy_site.obj",
+      "type": "blob",
+      "sha": "196f9c7451a052998d8b2d6e078f07b92d0b9a16",
+      "size": 3797
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy_site.xml",
+      "type": "blob",
+      "sha": "75d2ea34d6848f5092fa1a125dfd7dce850dea97",
+      "size": 1415
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy_texture.png",
+      "type": "blob",
+      "sha": "15f16f8185d4f09b3f4e5531c939dccb28269a9c",
+      "size": 11230178
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/desk_caddy/visual/desk_caddy_vis.msh",
+      "type": "blob",
+      "sha": "44224ba7de257b5adba82b97de10667c1862fbad",
+      "size": 2696776
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/dining_set_group/dining_set_group.xml",
+      "type": "blob",
+      "sha": "38dc6ae22292ed4899c921993259a802f17507e0",
+      "size": 2706
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/dining_set_group/dining_set_utensils.mtl",
+      "type": "blob",
+      "sha": "fe041fceedce63512fd2bd9b4af9f6544f4ecdfb",
+      "size": 256
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/dining_set_group/dining_set_utensils.obj",
+      "type": "blob",
+      "sha": "9f33210f528c389e687ad33bc9459ad71b156ab9",
+      "size": 160007
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/dining_set_group/metal.png",
+      "type": "blob",
+      "sha": "3624f17479ea4fa6e9fbe1678a2b8455d4a8afa2",
+      "size": 196878
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/dining_set_group/visual/dining_set_utensils_vis.msh",
+      "type": "blob",
+      "sha": "24be31d5e2fcfdee86c9e2260a617dc7126ab32d",
+      "size": 262240
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/dining_set_group/white_linen_texture.png",
+      "type": "blob",
+      "sha": "8858c4cb54c1ce9098d16313e8f8c1dacf5d22e0",
+      "size": 465048
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/metal_diff.png",
+      "type": "blob",
+      "sha": "ba26f0a186a53d85b06ac86b1113ad4efc3f2787",
+      "size": 1036822
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot.xml",
+      "type": "blob",
+      "sha": "bd108aec4ca49f22fee5008280b09eb8a3ca60aa",
+      "size": 4917
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_body.mtl",
+      "type": "blob",
+      "sha": "7d4a8a31d4a74443a231ffbd35fac8cbd0d6ba72",
+      "size": 244
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_body.obj",
+      "type": "blob",
+      "sha": "9556a3a6c3a8b0fb88ce674ff2d39d8a4e89ceb2",
+      "size": 109476
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_col.obj",
+      "type": "blob",
+      "sha": "c7af5d9a867192ce40e35266dc0f2f199a36ee3a",
+      "size": 14278
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_handle.mtl",
+      "type": "blob",
+      "sha": "aad6050d1d1bc6a8f6acf36160b0fb15c24445d5",
+      "size": 248
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_handle.obj",
+      "type": "blob",
+      "sha": "f11e932db419bfe3f5bab553ab8a86a84cea264b",
+      "size": 49121
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_handle.xml",
+      "type": "blob",
+      "sha": "584c2eb9acf8b2bc3ba07dac273f605fc0345a6f",
+      "size": 4430
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/rubber_black.png",
+      "type": "blob",
+      "sha": "128a2d6de430e8b322fe02893411a376a04477f8",
+      "size": 492169
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/visual/moka_pot_body_vis.msh",
+      "type": "blob",
+      "sha": "8b2a00b3ab7c4b36447364040b4d58ea6ded5ee1",
+      "size": 155212
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/moka_pot/visual/moka_pot_handle_vis.msh",
+      "type": "blob",
+      "sha": "49b5f16e022f33f9d53e4aaf350c72166d26b4b9",
+      "size": 81772
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/porcelain_mug/porcelain_mug.mtl",
+      "type": "blob",
+      "sha": "d3c48a5607eb6107f5a62e4b8038ab4868e63412",
+      "size": 251
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/porcelain_mug/porcelain_mug.obj",
+      "type": "blob",
+      "sha": "78170c9c31b8bced6981c866827aadd93abff011",
+      "size": 1558046
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/porcelain_mug/porcelain_mug.xml",
+      "type": "blob",
+      "sha": "290fd410b6ae373c4e6280dd14cdbe7a8a66608e",
+      "size": 6073
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/porcelain_mug/porcelain_mug_col.obj",
+      "type": "blob",
+      "sha": "f4f7ce142910b33f184b0d8d503afee0aae324b3",
+      "size": 21253
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/porcelain_mug/porcelain_mug_texture.png",
+      "type": "blob",
+      "sha": "4fbb8b96df475b02a297a2466e6f953d5aa5214b",
+      "size": 7293802
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/porcelain_mug/visual/porcelain_mug_vis.msh",
+      "type": "blob",
+      "sha": "788e43ef8969f13793be5c89a5092c3bb6fc39fe",
+      "size": 1797568
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/red_coffee_mug/red_coffee_mug.mtl",
+      "type": "blob",
+      "sha": "d9ec9c06c98fd2befc07c5eef0a9e2b7f50e760d",
+      "size": 253
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/red_coffee_mug/red_coffee_mug.obj",
+      "type": "blob",
+      "sha": "54a5cda1a19eb017e81f68c8123a763401735fa5",
+      "size": 1035116
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/red_coffee_mug/red_coffee_mug.xml",
+      "type": "blob",
+      "sha": "0f7224bad560ac75537b08566ec461c11a87e2f5",
+      "size": 3485
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/red_coffee_mug/red_coffee_mug_col.obj",
+      "type": "blob",
+      "sha": "562dff752d5220eb73654d7cb4d713cfbfbc04c2",
+      "size": 10365
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/red_coffee_mug/red_coffee_mug_texture.png",
+      "type": "blob",
+      "sha": "aa45ec8403646aebef687395d7ddbfb24b5856b7",
+      "size": 9780486
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/red_coffee_mug/visual/red_coffee_mug_vis.msh",
+      "type": "blob",
+      "sha": "67d45c0975bf945dc958dcf6b2f67b8c381af3f5",
+      "size": 1212208
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_storage_box/ceramic.png",
+      "type": "blob",
+      "sha": "cbfbd3543e08d1d0a4d66746a58b04d1ecc9066c",
+      "size": 1442030
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_storage_box/visual/white_storage_box_vis.msh",
+      "type": "blob",
+      "sha": "2660d3606856d393651c828d1ef0400612682490",
+      "size": 48400
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_storage_box/white_storage_box.mtl",
+      "type": "blob",
+      "sha": "ce9b6738b154f494c61bc8c0613dea930000e795",
+      "size": 244
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_storage_box/white_storage_box.obj",
+      "type": "blob",
+      "sha": "735551c52fbf61a86b82f9d10ebe57a8a934c728",
+      "size": 30847
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_storage_box/white_storage_box.xml",
+      "type": "blob",
+      "sha": "695e72aa272ef4cb467e09f72691a2f76fb85be2",
+      "size": 2491
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_storage_box/white_storage_box_col.obj",
+      "type": "blob",
+      "sha": "66fc926383c49b915d926b029bc03630be0e03df",
+      "size": 3745
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_yellow_mug/visual/white_yellow_mug_vis.msh",
+      "type": "blob",
+      "sha": "cba0987363e2da77be4b1b99455fff6cd28173d8",
+      "size": 913048
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_yellow_mug/white_yellow_mug.mtl",
+      "type": "blob",
+      "sha": "2af2ec642a9c3afd4c88c29c30cf314846aa77ce",
+      "size": 257
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_yellow_mug/white_yellow_mug.obj",
+      "type": "blob",
+      "sha": "d340635bf590e7e61568b82f30f0976d5d5fd498",
+      "size": 774409
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_yellow_mug/white_yellow_mug.xml",
+      "type": "blob",
+      "sha": "e10314ab93566a7f0d375059b019fe925a9e15cc",
+      "size": 10121
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_yellow_mug/white_yellow_mug_col.obj",
+      "type": "blob",
+      "sha": "b1eed24a3ccbff58902523c4566e50f44182fe31",
+      "size": 38330
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/white_yellow_mug/white_yellow_mug_texture.png",
+      "type": "blob",
+      "sha": "945fc11f107a38c6282735f77177816e45c2bda9",
+      "size": 8119611
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/Cork_Texture_by_faycop.jpg",
+      "type": "blob",
+      "sha": "91d9a1fca9ee33f1f96888f7fa0aff5c36378052",
+      "size": 277008
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/cork_texture.png",
+      "type": "blob",
+      "sha": "1bbe45ce4f59edc193b829508fc7bd04483ab534",
+      "size": 1322298
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/label_wine.png",
+      "type": "blob",
+      "sha": "6ca1b63d6f198e66bf8b0c1331375166d15f9e8c",
+      "size": 158360
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/visual/wine_bottle_red_cork_vis.msh",
+      "type": "blob",
+      "sha": "c1a504b2f3364fb65c3cff472c0b321e5ac2cd39",
+      "size": 96352
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/visual/wine_bottle_red_logo_vis.msh",
+      "type": "blob",
+      "sha": "d2c4808d828ab4ab1f7e2deb0b227deb9ae15e92",
+      "size": 3472
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/visual/wine_bottle_red_main_vis.msh",
+      "type": "blob",
+      "sha": "47f21e97293a16b9c68709a007265ec56b65e886",
+      "size": 487096
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle.xml",
+      "type": "blob",
+      "sha": "751f47e936e12db803b52c40d4169f99853eacc2",
+      "size": 6827
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_cork.mtl",
+      "type": "blob",
+      "sha": "bdd5b96d322a12b254541d000fb97fae0b5563ad",
+      "size": 263
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_cork.obj",
+      "type": "blob",
+      "sha": "9c8501d6b023235142311340d015760c8dee188c",
+      "size": 59786
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_logo.mtl",
+      "type": "blob",
+      "sha": "55af56352f2ad803fab5b248ad4c10768427f845",
+      "size": 251
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_logo.obj",
+      "type": "blob",
+      "sha": "99aa9b422dbc09e7413f1a450563e837026910aa",
+      "size": 2768
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_main.mtl",
+      "type": "blob",
+      "sha": "e67ff1de1ef9aec5dd5cc3afde2c3bf149ae746e",
+      "size": 606
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_main.obj",
+      "type": "blob",
+      "sha": "565a143cbbf022599dfe0fe551e39f278aa47c93",
+      "size": 304055
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_main.xml",
+      "type": "blob",
+      "sha": "323850527d6d1a782193bc64a26997a82549409a",
+      "size": 5875
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_main_col.obj",
+      "type": "blob",
+      "sha": "49831c92f0a20bc570b037f0eb994be8a665214f",
+      "size": 20286
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/light-wood.png",
+      "type": "blob",
+      "sha": "f63484f64c56e24a5db941a8271c7334944a5e46",
+      "size": 801173
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/light_yellow_metal.png",
+      "type": "blob",
+      "sha": "a8fe3967275d447af4e14a30893488e0098b3418",
+      "size": 1729294
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/mahogany.png",
+      "type": "blob",
+      "sha": "f2eb0b6529210409797320785cb44bb04224ae06",
+      "size": 66375
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/metal.png",
+      "type": "blob",
+      "sha": "3624f17479ea4fa6e9fbe1678a2b8455d4a8afa2",
+      "size": 196878
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/visual/wine_rack_planes_vis.msh",
+      "type": "blob",
+      "sha": "57c40ee7e4aaf86aecc5966c3f41f3105fe023c4",
+      "size": 65140
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/visual/wine_rack_stand_vis.msh",
+      "type": "blob",
+      "sha": "f7299b3628551a6e2eaf11ed9ca2d6fc3871a725",
+      "size": 41488
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/visual/wine_rack_stoppers_vis.msh",
+      "type": "blob",
+      "sha": "44aec53d507801138f9db8526511f6f158991fe8",
+      "size": 20752
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack.xml",
+      "type": "blob",
+      "sha": "bbe734ff93f6ab3274642128aa35377f4fcb9b07",
+      "size": 4121
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_planes.mtl",
+      "type": "blob",
+      "sha": "9c39b235e9a2fabea8967dee25c51f050536e0f6",
+      "size": 321
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_planes.obj",
+      "type": "blob",
+      "sha": "d3de2600a2b903e1d6a7f7e0ca8d31f00327b115",
+      "size": 45151
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_planes.xml",
+      "type": "blob",
+      "sha": "e72f398fc8ee0c4588f4656f3312a9387b94126a",
+      "size": 1372
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_planes_col.obj",
+      "type": "blob",
+      "sha": "80cce6c0dc96ba0d71063f662365a3dc611ebd97",
+      "size": 1900
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stand.mtl",
+      "type": "blob",
+      "sha": "a9958daad3b6fd32342b0ff95f090c22713ea5af",
+      "size": 343
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stand.obj",
+      "type": "blob",
+      "sha": "7d1c570d0e9cc4a7a15b9d9c71189057d9ca811b",
+      "size": 28554
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stand.xml",
+      "type": "blob",
+      "sha": "815274ae3fe62ed9228df3354f3b69d52ea400cd",
+      "size": 2071
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stand_col.obj",
+      "type": "blob",
+      "sha": "05d184bc26da757d978b28d0e52ba69c1ef2cc72",
+      "size": 4719
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stoppers.mtl",
+      "type": "blob",
+      "sha": "390aa2c50186563354e956dd7db2a6cea04aa1f7",
+      "size": 1714
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stoppers.obj",
+      "type": "blob",
+      "sha": "bd25537a5ab7a0deef8ded696f20668ba4624a23",
+      "size": 17925
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stoppers.xml",
+      "type": "blob",
+      "sha": "0a82e79f4edc1fd879fdf7984696d62949b77f6e",
+      "size": 1388
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stoppers_col.obj",
+      "type": "blob",
+      "sha": "dc963f4a4e34df446c0da22d2a53610815c7445b",
+      "size": 1918
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack_stand/metal.png",
+      "type": "blob",
+      "sha": "3624f17479ea4fa6e9fbe1678a2b8455d4a8afa2",
+      "size": 196878
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack_stand/visual/wine_rack_stand_vis.msh",
+      "type": "blob",
+      "sha": "c8960e9bde067ee9065f11d13c2f892a99e33885",
+      "size": 41488
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack_stand/wine_rack_stand.mtl",
+      "type": "blob",
+      "sha": "6b65c2055f6416d8c3ccac3f7701e8c9c6716f0a",
+      "size": 242
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack_stand/wine_rack_stand.obj",
+      "type": "blob",
+      "sha": "e3e06bdef3cbac42306acbb5ca1de347593a65fa",
+      "size": 28554
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack_stand/wine_rack_stand.xml",
+      "type": "blob",
+      "sha": "33de9687fadb7484aee40976c27acbc3252608da",
+      "size": 2067
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wine_rack_stand/wine_rack_stand_col.obj",
+      "type": "blob",
+      "sha": "50aabb9411d4d33db2a5983d19dcb065d55a749f",
+      "size": 4723
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/dark_fine_wood.png",
+      "type": "blob",
+      "sha": "2f598560d3b90873598667c259d958fcc4648be7",
+      "size": 42358
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/visual/wooden_cabinet_base_vis.msh",
+      "type": "blob",
+      "sha": "79f7b7bb2f9c09f2bf4d3637eddcddc5d44f659b",
+      "size": 21400
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.mtl",
+      "type": "blob",
+      "sha": "11c00a85e117fe2466f73b71d4ca83f412dbeb0d",
+      "size": 441
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.obj",
+      "type": "blob",
+      "sha": "3f8046f83c03f60bc738ea9bf4b1ae713f2cbd3c",
+      "size": 14212
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.xml",
+      "type": "blob",
+      "sha": "6e3e5fb9753f690286bad85937fb0be80e9b05aa",
+      "size": 3038
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base_col.obj",
+      "type": "blob",
+      "sha": "0659b757109d3a5c0d689120a09b1f4015b96e94",
+      "size": 11328
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_shelf/dark_fine_wood.png",
+      "type": "blob",
+      "sha": "2f598560d3b90873598667c259d958fcc4648be7",
+      "size": 42358
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_shelf/visual/wooden_shelf_vis.msh",
+      "type": "blob",
+      "sha": "79f7b7bb2f9c09f2bf4d3637eddcddc5d44f659b",
+      "size": 21400
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_shelf/wooden_shelf.mtl",
+      "type": "blob",
+      "sha": "d863756a5abdcd180e11eff9c24003b67dc7511b",
+      "size": 486
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_shelf/wooden_shelf.obj",
+      "type": "blob",
+      "sha": "d485e525b8c4ddc7b552f864eec9b76bc211dd20",
+      "size": 14229
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_shelf/wooden_shelf.xml",
+      "type": "blob",
+      "sha": "5896664769184eff77b9f74842ddbd8637855a9d",
+      "size": 3658
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_shelf/wooden_shelf_col.obj",
+      "type": "blob",
+      "sha": "7fd06ae08b2ebb9c113819157ce91449f148dc0d",
+      "size": 11321
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_tray/crate_mat_BaseColor.png",
+      "type": "blob",
+      "sha": "adf53c9ccc45c54a3189e187a6371f4178103521",
+      "size": 4988248
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_tray/visual/wooden_tray_vis.msh",
+      "type": "blob",
+      "sha": "f04d6bfc297721b86badec0e45df9341fb797e3f",
+      "size": 19456
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_tray/wooden_tray.mtl",
+      "type": "blob",
+      "sha": "0c72654534d33301a78b01234d5f95faf158cbf5",
+      "size": 307
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_tray/wooden_tray.obj",
+      "type": "blob",
+      "sha": "512d840e346e4b2966ef2a0efee3234f4a11295e",
+      "size": 13536
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_tray/wooden_tray.xml",
+      "type": "blob",
+      "sha": "55032bb68b6a02d329b3da986844ffd924082e0a",
+      "size": 4573
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_tray/wooden_tray_col.obj",
+      "type": "blob",
+      "sha": "96d6dcf489a682a89ab8a73fe26f53eb14b8b083",
+      "size": 14261
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/dark_fine_wood.png",
+      "type": "blob",
+      "sha": "2f598560d3b90873598667c259d958fcc4648be7",
+      "size": 42358
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/visual/wooden_two_layer_shelf_vis.msh",
+      "type": "blob",
+      "sha": "10c269c6c06daae25985aa3326f2be756e7a96d2",
+      "size": 11896
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.mtl",
+      "type": "blob",
+      "sha": "921ae90274a3e5bbc627f5be6733ffbd9cde9c18",
+      "size": 439
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.obj",
+      "type": "blob",
+      "sha": "734cf93e032e028ea021171d876ad6996bad12d2",
+      "size": 8385
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.xml",
+      "type": "blob",
+      "sha": "39e1d414b58206ae1ac815fd2f5a1cb2ff87ea20",
+      "size": 2825
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf_col.obj",
+      "type": "blob",
+      "sha": "ef2b4d726f4c28eb5227b1282d5f6cd52639506f",
+      "size": 8243
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf_site.obj",
+      "type": "blob",
+      "sha": "ffe78c890fa1e0ce00fe555f39cf6c28d62d92b8",
+      "size": 2833
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/yellow_book/visual/yellow_book_vis.msh",
+      "type": "blob",
+      "sha": "96c95336aa7487e909a97b9e2f8878fed5639b87",
+      "size": 773296
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/yellow_book/yellow_book.mtl",
+      "type": "blob",
+      "sha": "f7e2b9fcaef216dfcb1d5b212168563de0714fdc",
+      "size": 631
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/yellow_book/yellow_book.obj",
+      "type": "blob",
+      "sha": "b0f4eff62201633a8db59aeb63b6b80bbf7af6c7",
+      "size": 511301
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/yellow_book/yellow_book.png",
+      "type": "blob",
+      "sha": "14aa3dad1127a4ff6d0346a430465adae0472531",
+      "size": 14194
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/yellow_book/yellow_book.xml",
+      "type": "blob",
+      "sha": "b7f3754c8da1238d73ab553053642dcc762fe83c",
+      "size": 1085
+    },
+    {
+      "path": "libero/libero/assets/turbosquid_objects/yellow_book/yellow_book_col.obj",
+      "type": "blob",
+      "sha": "4db429531217ce66e0f54b23b018f2ba5277be02",
+      "size": 934
+    },
+    {
+      "path": "libero/libero/assets/wall.xml",
+      "type": "blob",
+      "sha": "7d1581fb08ed16c8f1a0b943e22ab3de0151e8a7",
+      "size": 755
+    },
+    {
+      "path": "libero/libero/assets/wall_frames.stl",
+      "type": "blob",
+      "sha": "f4389690be228b08999a11bd50eb71d9231c0cc0",
+      "size": 20084
+    }
+  ]
+}

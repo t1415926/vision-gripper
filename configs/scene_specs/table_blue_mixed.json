@@ -1,0 +1,123 @@
+{
+  "scene_id": "table_blue_mixed",
+  "table_style": "blue",
+  "floor_style": "light-gray",
+  "wall_style": "light-blue",
+  "jitter_xy_m": 0.01,
+  "minimum_separation_m": 0.12,
+  "objects": [
+    {
+      "name": "block_red",
+      "role": "target",
+      "asset": "box",
+      "xy": [
+        -0.12,
+        -0.13
+      ],
+      "size": [
+        0.018,
+        0.022,
+        0.02
+      ],
+      "rgba": [
+        0.85,
+        0.12,
+        0.12,
+        1
+      ]
+    },
+    {
+      "name": "cylinder_green",
+      "role": "target",
+      "asset": "cylinder",
+      "xy": [
+        -0.12,
+        0.13
+      ],
+      "size": [
+        0.02,
+        0.022
+      ],
+      "rgba": [
+        0.15,
+        0.7,
+        0.2,
+        1
+      ]
+    },
+    {
+      "name": "butter_1",
+      "role": "distractor",
+      "asset": "butter",
+      "xy": [
+        0.16,
+        -0.22
+      ],
+      "size": null,
+      "rgba": null
+    },
+    {
+      "name": "cream_cheese_1",
+      "role": "distractor",
+      "asset": "cream_cheese",
+      "xy": [
+        0.16,
+        0.22
+      ],
+      "size": null,
+      "rgba": null
+    }
+  ],
+  "initial_seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019
+  ],
+  "splits": {
+    "debug": [
+      0,
+      1
+    ],
+    "train": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "validation": [
+      14,
+      15,
+      16
+    ],
+    "test": [
+      17,
+      18,
+      19
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "backend": "grasp",
+  "scene": {
+    "format_version": "1.2.0",
+    "suite": "custom_cube",
+    "task_id": 0,
+    "task_name": "combo_v2_mixed_grasp_geometry_base_n6",
+    "initial_state": 4,
+    "seed": 0,
+    "target": "cream_cheese_target",
+    "instruction": "Grasp the masked object and lift it above the table.",
+    "robot": "Panda",
+    "camera": "agentview",
+    "image_size": 256,
+    "control_hz": 20,
+    "max_steps": 60,
+    "settle_steps": 20,
+    "lift_height_m": 0.08,
+    "hold_steps": 10,
+    "output_dir": "/aidata/Dts/vison-arm/outputs/validation/unused"
+  },
+  "model": {
+    "adapter": "vision_mask_flow",
+    "checkpoint": "/aidata/Dts/vison-arm/outputs/training-runs/vision-frozen-condition-v1/checkpoints/step-00050000",
+    "chunk_size": 50,
+    "num_steps": 10,
+    "device": "cuda:0"
+  },
+  "execute_steps": 5,
+  "max_steps": 60,
+  "control_hz": 20,
+  "empty_mask_policy": "continue",
+  "noise_seed": 100000,
+  "warmup_queries": 1,
+  "inputs": ["wrist_rgb", "target_mask", "joint_pos", "gripper_qpos"]
+}

@@ -1,0 +1,807 @@
+{
+  "plan_version": 1,
+  "expert_version": "geometry-fsm-v4",
+  "created_local_date": "2026-10-29",
+  "acceptance": {
+    "lift_height_m": 0.08,
+    "hold_steps": 10,
+    "control_hz": 20,
+    "contact": "both finger-pad groups on designated target",
+    "baseline_step": 20
+  },
+  "rules": [
+    "All configurations predeclared; run exactly once in order",
+    "No test split; no action-phase interventions",
+    "No failure discard, retries, or seed selection",
+    "Promotion requires all three single-object cases and clutter pass; bounded evidence only"
+  ],
+  "scene_specs": [
+    {
+      "scene_id": "dev_grasp_butter_0_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "butter",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            -0.08,
+            -0.12
+          ],
+          "yaw_rad": 0
+        }
+      ],
+      "initial_seeds": [
+        291000
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_butter_1_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "butter",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            -0.04,
+            0.04
+          ],
+          "yaw_rad": 0.45
+        }
+      ],
+      "initial_seeds": [
+        291001
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_butter_2_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "butter",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            0.02,
+            0.14
+          ],
+          "yaw_rad": -0.65
+        }
+      ],
+      "initial_seeds": [
+        291002
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_butter_3_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "butter",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            -0.08,
+            -0.1
+          ],
+          "yaw_rad": 0.37
+        },
+        {
+          "name": "distractor",
+          "role": "distractor",
+          "asset": "chocolate_pudding",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            -0.08,
+            0.15
+          ]
+        }
+      ],
+      "initial_seeds": [
+        291003
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_cream_cheese_0_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "cream_cheese",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            -0.08,
+            -0.12
+          ],
+          "yaw_rad": 0
+        }
+      ],
+      "initial_seeds": [
+        291004
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_cream_cheese_1_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "cream_cheese",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            -0.04,
+            0.04
+          ],
+          "yaw_rad": 0.45
+        }
+      ],
+      "initial_seeds": [
+        291005
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_cream_cheese_2_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "cream_cheese",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            0.02,
+            0.14
+          ],
+          "yaw_rad": -0.65
+        }
+      ],
+      "initial_seeds": [
+        291006
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_cream_cheese_3_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "cream_cheese",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            -0.08,
+            -0.1
+          ],
+          "yaw_rad": 0.37
+        },
+        {
+          "name": "distractor",
+          "role": "distractor",
+          "asset": "chocolate_pudding",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            -0.08,
+            0.15
+          ]
+        }
+      ],
+      "initial_seeds": [
+        291007
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_box_0_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "box",
+          "size": [
+            0.018,
+            0.024,
+            0.02
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            -0.08,
+            -0.12
+          ],
+          "yaw_rad": 0.37
+        }
+      ],
+      "initial_seeds": [
+        291008
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_box_1_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "box",
+          "size": [
+            0.018,
+            0.024,
+            0.02
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            -0.04,
+            0.04
+          ],
+          "yaw_rad": -0.83
+        }
+      ],
+      "initial_seeds": [
+        291009
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_box_2_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "box",
+          "size": [
+            0.018,
+            0.024,
+            0.02
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            0.02,
+            0.14
+          ],
+          "yaw_rad": 1.21
+        }
+      ],
+      "initial_seeds": [
+        291010
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_box_3_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "box",
+          "size": [
+            0.018,
+            0.024,
+            0.02
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            -0.08,
+            -0.1
+          ],
+          "yaw_rad": 0.58
+        },
+        {
+          "name": "distractor",
+          "role": "distractor",
+          "asset": "chocolate_pudding",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            -0.08,
+            0.15
+          ]
+        }
+      ],
+      "initial_seeds": [
+        291011
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_cylinder_0_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "cylinder",
+          "size": [
+            0.015,
+            0.025
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            -0.08,
+            -0.12
+          ],
+          "yaw_rad": 0
+        }
+      ],
+      "initial_seeds": [
+        291012
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_cylinder_1_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "cylinder",
+          "size": [
+            0.02,
+            0.015
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            -0.04,
+            0.04
+          ],
+          "yaw_rad": 0.45
+        }
+      ],
+      "initial_seeds": [
+        291013
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_cylinder_2_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "cylinder",
+          "size": [
+            0.025,
+            0.022
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            0.02,
+            0.14
+          ],
+          "yaw_rad": -0.65
+        }
+      ],
+      "initial_seeds": [
+        291014
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_grasp_cylinder_3_v4b",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "cylinder",
+          "size": [
+            0.022,
+            0.02
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            -0.08,
+            -0.1
+          ],
+          "yaw_rad": 0.37
+        },
+        {
+          "name": "distractor",
+          "role": "distractor",
+          "asset": "chocolate_pudding",
+          "size": null,
+          "rgba": null,
+          "xy": [
+            -0.08,
+            0.15
+          ]
+        }
+      ],
+      "initial_seeds": [
+        291015
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    }
+  ],
+  "episodes": [
+    {
+      "id": "dev_grasp_butter_0_v4b",
+      "category": "butter",
+      "scene_id": "dev_grasp_butter_0_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_butter_1_v4b",
+      "category": "butter",
+      "scene_id": "dev_grasp_butter_1_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_butter_2_v4b",
+      "category": "butter",
+      "scene_id": "dev_grasp_butter_2_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_cream_cheese_0_v4b",
+      "category": "cream_cheese",
+      "scene_id": "dev_grasp_cream_cheese_0_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_cream_cheese_1_v4b",
+      "category": "cream_cheese",
+      "scene_id": "dev_grasp_cream_cheese_1_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_cream_cheese_2_v4b",
+      "category": "cream_cheese",
+      "scene_id": "dev_grasp_cream_cheese_2_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_box_0_v4b",
+      "category": "box",
+      "scene_id": "dev_grasp_box_0_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_box_1_v4b",
+      "category": "box",
+      "scene_id": "dev_grasp_box_1_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_box_2_v4b",
+      "category": "box",
+      "scene_id": "dev_grasp_box_2_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_cylinder_0_v4b",
+      "category": "cylinder",
+      "scene_id": "dev_grasp_cylinder_0_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_cylinder_1_v4b",
+      "category": "cylinder",
+      "scene_id": "dev_grasp_cylinder_1_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_cylinder_2_v4b",
+      "category": "cylinder",
+      "scene_id": "dev_grasp_cylinder_2_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_grasp_butter_3_v4b",
+      "category": "butter",
+      "scene_id": "dev_grasp_butter_3_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": true
+    },
+    {
+      "id": "dev_grasp_cream_cheese_3_v4b",
+      "category": "cream_cheese",
+      "scene_id": "dev_grasp_cream_cheese_3_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": true
+    },
+    {
+      "id": "dev_grasp_box_3_v4b",
+      "category": "box",
+      "scene_id": "dev_grasp_box_3_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": true
+    },
+    {
+      "id": "dev_grasp_cylinder_3_v4b",
+      "category": "cylinder",
+      "scene_id": "dev_grasp_cylinder_3_v4b",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": true
+    },
+    {
+      "id": "regression_box_v4b",
+      "category": "legacy_box",
+      "scene_id": "table_blue_mixed",
+      "target": "block_red",
+      "initial_state": 0,
+      "clutter": true
+    },
+    {
+      "id": "regression_cylinder_v4b",
+      "category": "legacy_cylinder",
+      "scene_id": "table_blue_mixed",
+      "target": "cylinder_green",
+      "initial_state": 0,
+      "clutter": true
+    }
+  ],
+  "revision_note": "v4b: retain all v4 failures; positive 1mm center regions; schema-compatible hashed geometry sidecar. Same seeds/yaws/sizes/nominal positions; new scene IDs."
+}

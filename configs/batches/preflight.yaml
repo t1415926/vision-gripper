@@ -1,0 +1,7 @@
+name: batch-preflight-ab
+jobs:
+  - config: configs/data_generation/cube_pair_wide.yaml
+    initial_states: [0]
+    targets: [cube_1, cube_2]
+    expert: geometry-fsm-v4
+    repeat: 1

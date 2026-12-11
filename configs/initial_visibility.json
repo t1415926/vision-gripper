@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "required_cameras": ["agentview", "robot0_eye_in_hand"],
+  "minimum_visible_pixels": 1
+}

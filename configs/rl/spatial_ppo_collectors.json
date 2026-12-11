@@ -1,0 +1,48 @@
+{
+  "checkpoint": "/aidata/Dts/vison-arm/outputs/training-runs/spatial-v2-resnet50-20261120/checkpoints/step-00050000",
+  "baseline_manifest": "outputs/spatial-v2-r50-success-eval-20261120/manifest.json",
+  "seed": 20261123,
+  "device": "cuda:0",
+  "egl_gpu": 0,
+  "num_steps": 10,
+  "noise_seed": 200000,
+  "execute_steps": 5,
+  "workers": 8,
+  "rollout_decisions": 32,
+  "learning_rate": 3e-05,
+  "epochs": 2,
+  "minibatch": 32,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip": 0.1,
+  "value_coef": 0.5,
+  "entropy_coef": 0.0001,
+  "bc_coef": 0.2,
+  "target_kl": 0.015,
+  "max_grad_norm": 0.5,
+  "unfreeze_projection_update": -1,
+  "validation_every": 10,
+  "validation_per_family": 20,
+  "stage": 0,
+  "curriculum_success_threshold": 0.8,
+  "reward": {},
+  "inference_gpus": [
+    0,
+    1
+  ],
+  "sim_gpus": [
+    0,
+    1
+  ],
+  "tensorboard": true,
+  "checkpoint_every": 1,
+  "max_hours": 3.0,
+  "run_kind": "training",
+  "expert_replicas_per_gpu": 1,
+  "collector_gpus": [
+    0,
+    0,
+    1,
+    1
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "targets": [
+    "box_red",
+    "box_small_blue",
+    "box_tall_yellow",
+    "cylinder_green",
+    "cylinder_tall_purple"
+  ],
+  "positions": [
+    {
+      "id": "p0",
+      "xyz": [
+        0.55,
+        -0.08,
+        0.32
+      ]
+    },
+    {
+      "id": "p1",
+      "xyz": [
+        0.53,
+        -0.08,
+        0.34
+      ]
+    },
+    {
+      "id": "p2",
+      "xyz": [
+        0.55,
+        -0.06,
+        0.34
+      ]
+    },
+    {
+      "id": "p3",
+      "xyz": [
+        0.52,
+        -0.06,
+        0.36
+      ]
+    },
+    {
+      "id": "p4",
+      "xyz": [
+        0.55,
+        -0.04,
+        0.36
+      ]
+    },
+    {
+      "id": "p5",
+      "xyz": [
+        0.53,
+        -0.04,
+        0.38
+      ]
+    },
+    {
+      "id": "p6",
+      "xyz": [
+        0.51,
+        -0.08,
+        0.38
+      ]
+    },
+    {
+      "id": "p7",
+      "xyz": [
+        0.54,
+        -0.02,
+        0.38
+      ]
+    }
+  ],
+  "backgrounds": [
+    "plaster_gray",
+    "wood_light",
+    "tile_brown",
+    "marble_white",
+    "plaster_green"
+  ],
+  "motions": [
+    {
+      "id": "hover",
+      "config": {
+        "motion_type": "hover",
+        "speed_mps": 0
+      }
+    },
+    {
+      "id": "linear_1",
+      "config": {
+        "motion_type": "linear_pingpong_3d",
+        "speed_mps": 0.01
+      }
+    },
+    {
+      "id": "linear_3",
+      "config": {
+        "motion_type": "linear_pingpong_3d",
+        "speed_mps": 0.03
+      }
+    },
+    {
+      "id": "linear_5",
+      "config": {
+        "motion_type": "linear_pingpong_3d",
+        "speed_mps": 0.05
+      }
+    },
+    {
+      "id": "ellipse_1",
+      "config": {
+        "motion_type": "ellipse_3d",
+        "speed_mps": 0.01
+      }
+    },
+    {
+      "id": "ellipse_3",
+      "config": {
+        "motion_type": "ellipse_3d",
+        "speed_mps": 0.03
+      }
+    }
+  ],
+  "repeats": 10,
+  "seed": 42,
+  "visibility": {
+    "minimum_pixels": 32,
+    "edge_margin_pixels": 2,
+    "scope": "entire_episode"
+  }
+}

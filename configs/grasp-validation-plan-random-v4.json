@@ -1,0 +1,182 @@
+{
+  "plan_version": 1,
+  "expert_version": "geometry-fsm-v4",
+  "created_local_date": "2026-10-29",
+  "acceptance": {
+    "lift_height_m": 0.08,
+    "hold_steps": 10,
+    "control_hz": 20,
+    "contact": "both finger-pad groups on designated target",
+    "baseline_step": 20
+  },
+  "rules": [
+    "All configurations predeclared; run exactly once in order",
+    "No test split; no action-phase interventions",
+    "No failure discard, retries, or seed selection",
+    "Promotion requires all three single-object cases and clutter pass; bounded evidence only"
+  ],
+  "revision_note": "Additional predeclared random-yaw extension, not replacement for v4c; three debug states. No seed search.",
+  "scene_specs": [
+    {
+      "scene_id": "dev_random_box_0_v4",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "box",
+          "size": [
+            0.018,
+            0.024,
+            0.02
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            -0.08,
+            -0.12
+          ],
+          "yaw_range_rad": [
+            -1.3,
+            -0.2
+          ]
+        }
+      ],
+      "initial_seeds": [
+        292000
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_random_box_1_v4",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "box",
+          "size": [
+            0.018,
+            0.024,
+            0.02
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            -0.04,
+            0.04
+          ],
+          "yaw_range_rad": [
+            0.2,
+            1.3
+          ]
+        }
+      ],
+      "initial_seeds": [
+        292001
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    },
+    {
+      "scene_id": "dev_random_box_2_v4",
+      "table_style": "blue",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue",
+      "jitter_xy_m": 0.001,
+      "minimum_separation_m": 0.12,
+      "objects": [
+        {
+          "name": "target",
+          "role": "target",
+          "asset": "box",
+          "size": [
+            0.018,
+            0.024,
+            0.02
+          ],
+          "rgba": [
+            0.2,
+            0.7,
+            0.25,
+            1
+          ],
+          "xy": [
+            0.02,
+            0.14
+          ],
+          "yaw_range_rad": [
+            -3.141592653589793,
+            3.141592653589793
+          ]
+        }
+      ],
+      "initial_seeds": [
+        292002
+      ],
+      "splits": {
+        "debug": [
+          0
+        ],
+        "train": [],
+        "validation": [],
+        "test": []
+      }
+    }
+  ],
+  "episodes": [
+    {
+      "id": "dev_random_box_0_v4",
+      "category": "box_random_yaw",
+      "scene_id": "dev_random_box_0_v4",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_random_box_1_v4",
+      "category": "box_random_yaw",
+      "scene_id": "dev_random_box_1_v4",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    },
+    {
+      "id": "dev_random_box_2_v4",
+      "category": "box_random_yaw",
+      "scene_id": "dev_random_box_2_v4",
+      "target": "target",
+      "initial_state": 0,
+      "clutter": false
+    }
+  ]
+}

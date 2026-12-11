@@ -1,0 +1,13 @@
+{
+  "LIBERO": {
+    "repository": "https://github.com/RLinf/LIBERO",
+    "branch": "rpent",
+    "commit": "a8323074d93a09e32bd898630a70531b1f51bc77"
+  },
+  "LIBERO-PRO": {
+    "repository": "https://github.com/RLinf/LIBERO-PRO",
+    "branch": "rpent",
+    "commit": "d1e11fb181b8544487d27742c0caa3a4d46452ad",
+    "installation": "GitHub source archive"
+  }
+}
